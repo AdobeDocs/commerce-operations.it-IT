@@ -4,9 +4,9 @@ description: Questa sottosezione fornisce una descrizione dettagliata dei proble
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
 workflow-type: tm+mt
-source-wordcount: '648'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -35,6 +35,8 @@ QPT v1.1.86 include le seguenti patch:
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: è stato risolto il problema che si verificava quando un cliente appena registrato che utilizzava lo stesso indirizzo per la spedizione e la fatturazione al primo ordine visualizzava l&#39;indirizzo elencato due volte durante il successivo pagamento.
 1. **ACP2E-5254**: è stato risolto il problema per cui i prodotti aggiunti a un elenco di richieste di acquisto non vengono visualizzati quando un cliente apre l&#39;elenco finché la cache non viene cancellata.
 1. **ACP2E-5268**: è stato risolto il problema che impediva la creazione di un prodotto configurabile se **[!UICONTROL Enable Frontend Resize]** è impostato su **[!UICONTROL No]**.
+1. **ACP2E-3752**: è stato corretto il problema a causa del quale l&#39;elaborazione dell&#39;importazione dei prodotti generava l&#39;errore `Undefined array key "apply_to"` quando venivano create molte operazioni di importazione dei prodotti.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: è stato risolto il problema che si verificava se i clienti accedevano a una categoria mentre le relative autorizzazioni erano abilitate.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: è stato risolto il problema che causava la generazione dell&#39;errore *Avviso: chiave di matrice &quot;apply_to&quot;* non definita durante la creazione di numerose operazioni di importazione dei prodotti.
 1. **ACP2E-5280**: è stato risolto il problema che si verificava se i clienti riscontravano un errore durante l&#39;accesso mentre **[!UICONTROL Category Permissions]** era abilitato.
 1. **ACP2E-5295**: è stato risolto il problema che impediva la reindicizzazione del prezzo del prodotto parallelo con l&#39;errore `Fail in child process` quando viene eseguito dopo l&#39;indicizzatore **[!UICONTROL Inventory]** nello stesso processo.
