@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 87f3d5af39cb1cb729726b18f3a4bbd0b7fe1fe4
+source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -68,7 +68,7 @@ QPT v1.1.85 include le seguenti patch:
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: è stato risolto il problema che impediva la corretta determinazione dell&#39;indirizzo IP del client.
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: è stato risolto il problema che si verificava se nella pagina Profilo società e nella pagina Modifica cliente amministratore veniva visualizzato un errore se l&#39;indirizzo di una società, salvato senza un&#39;area geografica, veniva aggiunta successivamente al paese.
 1. **ACP2E-5124**: è stato risolto il problema per cui il pulsante **[!UICONTROL Import]** rimane disponibile nei risultati di convalida dopo la convalida non riesce quando **[!UICONTROL Validation Strategy]** è impostato su **[!UICONTROL Stop on Error]**.
-1. **AC-17456**: è stato corretto il problema per cui la modifica dell&#39;ambito **[!UICONTROL Global]** nella pagina **[!UICONTROL Design Configuration]** del pannello di amministrazione restituisce un errore *HTTP 500* in PHP 8.4 e 8.5.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: risolve il problema per cui la modifica dell&#39;ambito globale nella pagina Configurazione progettazione del pannello di amministrazione restituisce un errore HTTP 500 in PHP 8.4 e 8.5.
 1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: è stato risolto il problema per cui **[!UICONTROL Quick Order]** accetta file non CSV rinominati con un&#39;estensione `.csv`.
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: è stato risolto il problema per cui le ricerche di più numeri di ordine separati da spazi o virgole nella griglia Ordini del pannello di amministrazione non restituiscono ordini corrispondenti.
 1. **ACP2E-5354**: è stato risolto il problema che causava la visualizzazione più volte di un cliente associato a un account società nella griglia di amministrazione **[!UICONTROL Customers]** a causa dell&#39;aggiornamento di un cliente tramite l&#39;API REST.
