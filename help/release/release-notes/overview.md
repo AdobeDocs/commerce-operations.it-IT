@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0266f36925944eeb0e05b1d778b9a32560e16d7f
+source-git-commit: a75b2c1611fe02259f78779641696859456c8008
 workflow-type: tm+mt
-source-wordcount: '545'
+source-wordcount: '569'
 ht-degree: 1%
 ---
 
@@ -29,6 +29,10 @@ La tabella seguente fornisce note sulla versione e informazioni importanti per A
 
 - [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/it/docs/commerce/cloud-service/release-notes)
 - [Adobe Commerce Optimizer](https://experienceleague.adobe.com/it/docs/commerce/optimizer/release-notes)
+
+**Aggiornamenti alla documentazione**
+
+Per un indice consolidato degli aggiornamenti recenti della documentazione di Adobe Commerce su Experience League e sul sito Adobe Developer, consulta [Aggiornamenti della documentazione](../documentation-updates.md).
 
 >[!ENDSHADEBOX]
 
@@ -71,7 +75,7 @@ La tabella seguente fornisce note sulla versione e informazioni importanti per A
             <li><a href="https://experienceleague.adobe.com/docs/commerce/catalog-service/release-notes">Servizio catalogo</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/live-search/release-notes">Live Search</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/payment-services/release-notes">Servizi di pagamento</a></li>
-            <li><a href="https://experienceleague.adobe.com/it/docs/commerce/aem-assets-integration/release-notes">Integrazione di AEM Assets per Commerce/a&gt;</li>
+            <li><a href="https://experienceleague.adobe.com/it/docs/commerce/aem-assets-integration/release-notes">Integrazione di AEM Assets per Commerce</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/product-recommendations/release-notes">Consigli di prodotto</a></li>
             <li><a href="https://experienceleague.adobe.com/it/docs/commerce/saas-data-export/release-notes">Servizio di esportazione dati SaaS</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/user-guides/integration-services/saas">Connettore servizi Commerce</a></li>
