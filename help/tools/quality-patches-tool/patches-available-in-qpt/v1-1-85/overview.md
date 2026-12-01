@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 98818099bc9c7a40bbcea5f3898dc88f574da13b
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '359'
+source-wordcount: '296'
 ht-degree: 0%
 ---
 
@@ -57,16 +57,14 @@ Questa sottosezione fornisce una descrizione dettagliata dei problemi risolti da
 QPT v1.1.85 include le seguenti patch:
 
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: è stato risolto il problema che causava l&#39;applicazione errata di uno sconto a tutti gli elementi figlio di un prodotto bundle a prezzo dinamico quando la regola corrispondeva solo al prodotto padre del bundle da parte di una regola a prezzo fisso del carrello con una condizione di categoria.
-1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: è stato risolto il problema per cui le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una visualizzazione diversa dello store anziché dalla visualizzazione dello store corrente.
+1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: è stato risolto il problema per cui le etichette degli attributi nella pagina **[!UICONTROL Compare Products]** visualizzano le traduzioni da una visualizzazione archivio diversa anziché dalla visualizzazione archivio corrente.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: è stato risolto il problema che causava la creazione di carrelli attivi duplicati da parte di `customerCart` query GraphQL simultanee o `POST /V1/carts/mine` richieste REST per clienti che non avevano già un carrello attivo.
-1. **ACP2E-5088**: è stato risolto il problema che causava la cancellazione del carrello permanente di un cliente alla scadenza della sessione.
+1. **[ACP2E-5088](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)**: è stato risolto il problema che causava la cancellazione del carrello permanente di un cliente alla scadenza della sessione.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: è stato risolto il problema che impediva la corretta determinazione dell&#39;indirizzo IP del client.
-1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: è stato risolto il problema che si verificava se nella pagina Profilo società e nella pagina Modifica cliente amministratore veniva visualizzato un errore se l&#39;indirizzo di una società, salvato senza un&#39;area geografica, veniva aggiunta successivamente al paese.
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: è stato risolto il problema che causava la visualizzazione di un errore nella pagina **[!UICONTROL Company Profile]** e nella pagina Modifica cliente amministratore quando un indirizzo aziendale salvato senza un&#39;area geografica veniva aggiunto al paese.
 1. **[ACP2E-5124](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)**: è stato risolto il problema per cui il pulsante **[!UICONTROL Import]** rimane disponibile nei risultati di convalida dopo la convalida non riesce quando **[!UICONTROL Validation Strategy]** è impostato su **[!UICONTROL Stop on Error]**.
-1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: risolve il problema per cui la modifica dell&#39;ambito globale nella pagina Configurazione progettazione del pannello di amministrazione restituisce un errore HTTP 500 in PHP 8.4 e 8.5.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: è stato corretto il problema per cui la modifica dell&#39;ambito **[!UICONTROL Global]** nella pagina **[!UICONTROL Design Configuration]** dell&#39;amministratore restituisce un errore `HTTP 500` in PHP 8.4 e 8.5.
 1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: è stato risolto il problema per cui **[!UICONTROL Quick Order]** accetta file non CSV rinominati con un&#39;estensione `.csv`.
-1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: è stato risolto il problema per cui le ricerche di più numeri di ordine separati da spazi o virgole nella griglia Ordini del pannello di amministrazione non restituiscono ordini corrispondenti.
-1. **ACP2E-5354**: è stato risolto il problema che causava la visualizzazione più volte di un cliente associato a un account società nella griglia di amministrazione **[!UICONTROL Customers]** a causa dell&#39;aggiornamento di un cliente tramite l&#39;API REST.
-1. **ACP2E-5208**: è stato risolto il problema che causava il ricaricamento della sezione **[!UICONTROL Requisition List]** in ogni navigazione delle pagine Storefront, anche quando non erano state apportate modifiche.
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: è stato risolto il problema per cui le ricerche di più numeri di ordine separati da spazi o virgole nella griglia di amministrazione **[!UICONTROL Orders]** non restituiscono ordini corrispondenti.
 
 Utilizza il menu a sinistra per passare a una pagina patch specifica.
