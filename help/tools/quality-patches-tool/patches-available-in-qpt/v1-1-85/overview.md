@@ -49,7 +49,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
+source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 0%
@@ -61,8 +61,8 @@ Questa sottosezione fornisce una descrizione dettagliata dei problemi risolti da
 
 QPT v1.1.85 include le seguenti patch:
 
+1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: è stato risolto il problema che causava l&#39;applicazione errata di uno sconto a tutti gli elementi figlio di un prodotto bundle a prezzo dinamico quando la regola corrispondeva solo al prodotto padre del bundle da parte di una regola a prezzo fisso del carrello con una condizione di categoria.
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: è stato risolto il problema per cui le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una visualizzazione diversa dello store anziché dalla visualizzazione dello store corrente.
-1. **ACP2E-5075**: è stato risolto il problema che causava l&#39;applicazione errata di uno sconto a tutti gli elementi figlio di un prodotto bundle a prezzo dinamico quando la regola corrispondeva solo al prodotto padre del bundle da parte di una regola a prezzo fisso del carrello con una condizione di categoria.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: è stato risolto il problema che causava la creazione di carrelli attivi duplicati da parte di `customerCart` query GraphQL simultanee o `POST /V1/carts/mine` richieste REST per clienti che non avevano già un carrello attivo.
 1. **ACP2E-5088**: è stato risolto il problema che causava la cancellazione del carrello permanente di un cliente alla scadenza della sessione.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: è stato risolto il problema che impediva la corretta determinazione dell&#39;indirizzo IP del client.
