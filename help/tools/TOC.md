@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
+source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
 workflow-type: tm+mt
-source-wordcount: '11453'
+source-wordcount: '11466'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: il salvataggio di un prodotto collegato nasconde un altro prodotto dalla vetrina con scorte personalizzate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5075: regola di prezzo del carrello basata su categorie con sconti eccessivi sui figli del bundle a prezzo dinamico](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: query GraphQL customerCart simultanee o richieste POST /V1/carts/mine REST per creare carrelli attivi duplicati](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: l&#39;indirizzo IP del client non è determinato correttamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
       - [ACP2E-4929: Le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una diversa visualizzazione store invece di quella corrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
