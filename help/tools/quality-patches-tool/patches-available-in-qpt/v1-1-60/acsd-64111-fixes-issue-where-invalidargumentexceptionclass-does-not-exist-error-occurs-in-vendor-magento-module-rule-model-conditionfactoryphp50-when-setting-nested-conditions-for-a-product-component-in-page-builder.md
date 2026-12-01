@@ -5,20 +5,17 @@ feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111: corregge l&#39;errore *InvalidArgumentException: La classe non esiste* durante l&#39;impostazione delle condizioni nidificate per un componente prodotto in [!DNL Page Builder]
 
 La patch ACSD-64111 risolve il problema in cui *InvalidArgumentException: la classe non esiste* si verifica in `vendor/magento/module-rule/Model/ConditionFactory.php:50` quando si impostano condizioni nidificate per un componente prodotto in [!DNL Page Builder]. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60. L’ID della patch è ACSD-64111. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
 
 ## Prodotti e versioni interessati
 
-**La patch è stata creata per la versione di Adobe Commerce:**
 
 * Adobe Commerce (tutti i metodi di distribuzione) 2.4.6-p8
 

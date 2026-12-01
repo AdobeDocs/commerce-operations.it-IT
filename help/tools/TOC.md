@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '11466'
+source-wordcount: '11547'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,12 @@ ht-degree: 0%
       - [ACP2E-4741: il salvataggio di un prodotto collegato nasconde un altro prodotto dalla vetrina con scorte personalizzate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5088: il carrello acquisti persistente viene cancellato alla scadenza della sessione del cliente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
+      - [ACP2E-5124: pulsante Importa disponibile nei risultati di convalida dopo la convalida non riuscita quando la strategia di convalida è Arresta in caso di errore](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+      - [AC-17456: errore HTTP 500 durante la modifica dell&#39;ambito globale nella pagina Configurazione progettazione in PHP 8.4 e 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212: l&#39;ordine rapido accetta file non CSV rinominati con estensione .csv](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
+      - [ACP2E-5300: la ricerca per parola chiave della griglia Ordini del pannello di amministrazione non restituisce alcun risultato per più numeri di ordine](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092: l’indirizzo dell’azienda senza un’area geografica causa un errore dopo l’aggiunta dell’area geografica del paese](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075: regola di prezzo del carrello basata su categorie con sconti eccessivi sui figli del bundle a prezzo dinamico](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077: query GraphQL customerCart simultanee o richieste POST /V1/carts/mine REST per creare carrelli attivi duplicati](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991: l&#39;indirizzo IP del client non è determinato correttamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
