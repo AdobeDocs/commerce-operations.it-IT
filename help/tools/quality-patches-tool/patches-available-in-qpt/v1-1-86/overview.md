@@ -46,9 +46,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '655'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -72,12 +72,12 @@ QPT v1.1.86 include le seguenti patch:
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: è stato risolto il problema che causava la visualizzazione dell&#39;errore &quot;Errore di spostamento della categoria&quot; durante lo spostamento di una categoria nella struttura delle categorie oppure la riscrittura di numerosi URL nell&#39;archivio.
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: è stato risolto il problema che determinava l&#39;accesso infinito di alcune richieste REST API quando la cache dei tipi e degli attributi EAV era disabilitata.
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: è stato corretto il problema per cui il passaggio da **[!UICONTROL In-Store Delivery]** a un altro metodo di consegna non comporta la cancellazione dell&#39;indirizzo dell&#39;archivio associato dal carrello.
+1. **[ACP2E-5254](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)**: è stato risolto il problema che impediva la visualizzazione dei prodotti aggiunti a un elenco di richieste di acquisto quando un cliente apre l&#39;elenco fino a quando la cache non viene cancellata.
 1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**: è stato risolto il problema per cui l&#39;indicizzatore **[!UICONTROL Catalog Product Permissions]** richiede molto più tempo se **[!UICONTROL Quick Order]** è abilitato in installazioni con molti store e gruppi di clienti.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: è stato risolto il problema per cui gli utenti amministratori senza l&#39;autorizzazione **[!UICONTROL Edit Product Status]** visualizzano *null come errore di deprecazione dell&#39;offset dell&#39;array* all&#39;apertura della pagina **[!UICONTROL Add Product]** in PHP 8.5.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**: è stato risolto il problema che si verificava quando un cliente appena registrato che utilizzava lo stesso indirizzo per la spedizione e la fatturazione al primo ordine visualizzava l&#39;indirizzo elencato due volte durante il successivo pagamento.
-1. **ACP2E-5254**: è stato risolto il problema che impediva la visualizzazione dei prodotti aggiunti a un elenco di richieste di acquisto quando un cliente apre l&#39;elenco fino a quando la cache non viene cancellata.
 1. **ACP2E-5268**: è stato risolto il problema che impediva la creazione di un prodotto configurabile se **[!UICONTROL Enable Frontend Resize]** è impostato su **[!UICONTROL No]**.
-1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: è stato risolto il problema che si verificava se i clienti riscontravano un errore durante l&#39;accesso mentre **[!UICONTROL Category Permissions]** era abilitato.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: è stato risolto il problema che si verificava se i clienti accedevano a una categoria mentre le relative autorizzazioni erano abilitate.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: è stato risolto il problema che causava la generazione dell&#39;errore *Avviso: chiave di matrice &quot;apply_to&quot;* non definita durante la creazione di numerose operazioni di importazione dei prodotti.
 1. **ACP2E-5295**: è stato risolto il problema che impediva la reindicizzazione del prezzo del prodotto parallelo con l&#39;errore `Fail in child process` quando viene eseguito dopo l&#39;indicizzatore **[!UICONTROL Inventory]** nello stesso processo.
 1. **ACP2E-5298**: è stato risolto il problema che consentiva agli utenti amministratori con accesso in sola visualizzazione alle regole di prezzo del carrello di generare o eliminare codici coupon.
