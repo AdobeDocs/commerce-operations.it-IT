@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 5175e06accb03cbc3c2eaab1d0e349406519379f
 workflow-type: tm+mt
-source-wordcount: '11547'
+source-wordcount: '11619'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,8 @@ ht-degree: 0%
       - [ACP2E-4741: il salvataggio di un prodotto collegato nasconde un altro prodotto dalla vetrina con scorte personalizzate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208: la sezione Elenco richieste di acquisto viene ricaricata su ogni navigazione della pagina Storefront senza modifiche](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
+      - [ACP2E-5354: il cliente dell’account aziendale viene visualizzato più volte nella griglia dei clienti amministratore dopo l’aggiornamento dell’API REST](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088: il carrello acquisti persistente viene cancellato alla scadenza della sessione del cliente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: pulsante Importa disponibile nei risultati di convalida dopo la convalida non riuscita quando la strategia di convalida è Arresta in caso di errore](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456: errore HTTP 500 durante la modifica dell&#39;ambito globale nella pagina Configurazione progettazione in PHP 8.4 e 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
@@ -1112,6 +1114,8 @@ ht-degree: 0%
       - [ACP2E-4929: Le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una diversa visualizzazione store invece di quella corrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5185: lo spostamento di una categoria nella struttura ad albero delle categorie genera un errore o richiede alcuni minuti se l&#39;archivio ha molte riscritture URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146: l’utente amministratore limitato a siti web specifici non può eliminare i clienti con lo stesso ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: errore durante l’accesso quando le autorizzazioni per la categoria sono abilitate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: gli utenti amministratori senza autorizzazione **[!UICONTROL Edit Product Status]** visualizzano l&#39;errore di deprecazione nella pagina **[!UICONTROL Add Product]** di PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425: i clienti ricevono e-mail di conferma dell’ordine duplicate per lo stesso ordine](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
