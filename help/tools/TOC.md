@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11684'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool]: strumento self-service per patch di qualità](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it){target="_blank"}
   - [Utilizzo](quality-patches-tool/usage.md)
-  - [Note sulla versione](quality-patches-tool/release-notes.md)
+  - Note sulla versione dello strumento Patch di qualità {#quality-patches-tool-release-notes}
+    - [Note sulla versione dello strumento Patch di qualità v1.1.0-1.1.X](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [Note sulla versione dello strumento Patch di qualità v1.0.3-1.0.26](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - Patch disponibili nello strumento Patch di qualità {#patches-available-in-qpt}
     - [Panoramica](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - v1.1.0 {#v1-1-0}
