@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5175e06accb03cbc3c2eaab1d0e349406519379f
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11619'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,9 @@ ht-degree: 0%
       - [ACP2E-4929: Le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una diversa visualizzazione store invece di quella corrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254: i prodotti aggiunti all&#39;elenco delle richieste di acquisto non vengono visualizzati quando il cliente apre l&#39;elenco fino a quando la cache non viene cancellata](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094: i caricamenti delle pagine sono più lenti quando si imposta la variabile di ambiente MAGENTO_DC_*](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221: l’indicizzatore delle autorizzazioni per i prodotti del catalogo richiede più tempo quando l’ordine rapido è abilitato in installazioni con molti negozi e gruppi di clienti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
       - [ACP2E-5185: lo spostamento di una categoria nella struttura ad albero delle categorie genera un errore o richiede alcuni minuti se l&#39;archivio ha molte riscritture URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
       - [ACP2E-5146: l’utente amministratore limitato a siti web specifici non può eliminare i clienti con lo stesso ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: errore durante l’accesso quando le autorizzazioni per la categoria sono abilitate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
