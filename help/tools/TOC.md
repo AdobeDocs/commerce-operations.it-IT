@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
-source-wordcount: '11756'
+source-wordcount: '11770'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,7 @@ ht-degree: 0%
       - [ACP2E-4929: Le etichette degli attributi nella pagina Confronta prodotti visualizzano le traduzioni da una diversa visualizzazione store invece di quella corrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5268: la creazione di un prodotto configurabile non riesce se l’opzione Abilita ridimensionamento front-end è impostata su No](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
       - [ACP2E-5298: gli utenti amministratori con accesso in sola visualizzazione alle regole di prezzo del carrello generano o eliminano codici coupon](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
       - [ACP2E-5295: la reindicizzazione del prezzo del prodotto parallela non riesce e viene restituito un errore di processo figlio quando viene eseguita dopo l&#39;indicizzatore Inventory](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
       - [ACP2E-5057: GraphQL restituisce i prezzi delle opzioni del bundle globale invece dei prezzi del sito web quando il prezzo del catalogo è impostato su Sito Web](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
