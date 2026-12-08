@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # Risoluzione dei problemi di [!DNL Commerce Version Tool]
@@ -216,6 +216,24 @@ Se viene visualizzato l&#39;avviso &quot;Nessuna patch trovata&quot;, consultare
 - Confrontare il risultato con le relative note sulla versione della patch di sicurezza.
 - Verifica che la base di codice ispezionata corrisponda all’ambiente distribuito su cui intendi creare un rapporto.
 - Contatta il supporto Adobe Commerce se lo stato sconosciuto blocca la pianificazione della correzione.
+
+### Stato CVE sconosciuto {#unknown-cve-status}
+
+Se una voce CVE (Common Vulnerabilities and Exposures) in `vulnerability_status` ha lo stato `UNKNOWN`, [!DNL CVT] non è in grado di determinare se l&#39;installazione è protetta da tale CVE. Questo stato non conferma che la patch manca o che l’installazione è protetta.
+
+Uno stato CVE `UNKNOWN` può derivare da una patch correlata che lo strumento non può classificare, elencata in `unknown_patches`. Il codice personalizzato può impedire che i controlli di rilevamento delle patch corrispondano al codice previsto.
+
+Per approfondire:
+
+1. Rivedere `unknown_patches` e identificare la patch associata al CVE utilizzando il Registro di sistema delle patch.
+1. Controllare `warnings` per individuare eventuali problemi di accesso al Registro di sistema o alle differenze di patch prima di analizzare le differenze di codice.
+1. Esaminare i risultati dell&#39;esecuzione inversa e successiva in `var/log/patch_status.log` per la patch sconosciuta.
+1. Confronta i file e le sezioni di codice che non corrispondono a nessuna personalizzazione nel codebase ispezionato.
+1. Esegui nuovamente il rapporto dopo aver risolto il problema di rilevamento e rivedi lo stato del CVE.
+
+Per gli avvisi e la correzione del rilevamento delle patch, vedere le sezioni precedenti relative alle patch mancanti o sconosciute e all&#39;accesso con differenze di patch. Se lo stato rimane `UNKNOWN`, contattare il supporto Adobe Commerce con i dettagli elencati in [Visualizzazione della Guida](#getting-help).
+
+Non presumere che uno stato CVE sconosciuto si riferisca a ogni patch del rapporto. Una patch senza CVE mappato ad essa non può produrre uno stato CVE `UNKNOWN`, anche se appare in `missing_patches`.
 
 ### L’output non viene generato
 
