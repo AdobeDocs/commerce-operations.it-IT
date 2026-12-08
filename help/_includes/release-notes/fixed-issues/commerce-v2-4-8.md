@@ -1320,9 +1320,9 @@ Ora, se un prodotto non è disponibile nel catalogo condiviso, non sarà visibil
 
 _ACP2E-3282 - [Contributo codice GitHub](https://github.com/magento/magento2/commit/5184c067)_
 
-#### Prodotti correlati Seleziona tutto/Deseleziona tutto
+#### Prodotti correlati Select Tutto/Deseleziona tutto
 
-In precedenza, i pulsanti &quot;Seleziona tutto&quot;/&quot;Deseleziona tutto&quot; per i prodotti correlati non funzionavano correttamente se un prodotto veniva selezionato manualmente. Dopo la correzione, questi pulsanti ora funzionano in modo coerente, anche dopo la selezione manuale, garantendo che tutti i prodotti siano selezionati correttamente o deselezionati.
+In precedenza, i pulsanti &quot;Select All&quot;/&quot;Unselect All&quot; (Deseleziona tutto) per i prodotti correlati non funzionavano correttamente se un prodotto veniva selezionato manualmente. Dopo la correzione, questi pulsanti ora funzionano in modo coerente, anche dopo la selezione manuale, garantendo che tutti i prodotti siano selezionati correttamente o deselezionati.
 
 _ACP2E-3286 - [Contributo codice GitHub](https://github.com/magento/magento2/commit/fd5cf3af)_
 
@@ -3199,7 +3199,7 @@ Ora è possibile utilizzare il modulo personalizzato nella griglia dell’ordine
 
 _ACP2E-2944 - [Contributo codice GitHub](https://github.com/magento/magento2/commit/3a7c4d17)_
 
-#### [Cloud] prodotti nella categoria - Aggiungi prodotti - Assegna - Seleziona tutto
+#### [Cloud] prodotti nella categoria - Aggiungi prodotti - Assegna - Select Tutti
 
 Ora gli utenti possono selezionare o deselezionare i prodotti utilizzando l’interruttore.
 
