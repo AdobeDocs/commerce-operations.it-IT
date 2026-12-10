@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
+source-git-commit: b5caa8e70da9675149fc949d6c7fafbc3bdcb849
 workflow-type: tm+mt
-source-wordcount: '11770'
+source-wordcount: '11774'
 ht-degree: 0%
 ---
 
@@ -1141,6 +1141,8 @@ ht-degree: 0%
       - [ACP2E-5046: l&#39;aggiornamento della pagina durante la creazione dell&#39;ordine in Admin aggiunge lo stesso SKU più volte](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)
       - [ACP2E-3094: la visualizzazione o la modifica delle autorizzazioni per le categorie con molte autorizzazioni causa la mancata risposta del browser](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
+    - v1.1.87 {#v1-1-87}
+      - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
   - [Verifica la patch per il problema Adobe Commerce con lo strumento Quality Patches](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - Riferimento per gli strumenti della riga di comando {#cli-reference}
   - [Adobe Commerce (on-premise)](reference/commerce-on-premises.md)

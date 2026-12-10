@@ -1,6 +1,6 @@
 ---
 title: Regole sul ciclo di vita del software
-description: Scopri le date chiave per la fine del supporto software per le versioni di Adobe Commerce.
+description: Scopri il supporto standard di Adobe Commerce, il supporto esteso e il periodo di transizione per la sola sicurezza, con date di fine del supporto per ogni riga della versione.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
 last-update: 2026-09-18
@@ -15,10 +15,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 78a34dc069a30b72a1e0baff36085a2458a05983
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '1353'
-ht-degree: 1%
+source-wordcount: '1557'
+ht-degree: 0%
 ---
 
 # criteri del ciclo di vita Adobe Commerce
@@ -33,13 +33,13 @@ Il periodo di supporto standard di tre anni dalla data di disponibilità general
 
 - **Correzioni di qualità** - I clienti possono accedere alle correzioni di qualità contattando [il supporto Adobe Commerce](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) o tramite [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it) self-service.
 
-- **Correzioni di sicurezza** - Adobe fornisce correzioni di sicurezza tramite patch di sicurezza cumulative e [file di patch di sicurezza isolati](versioning-policy.md#isolated-security-patch-file) non cumulativi per il periodo di supporto di tre anni.
+- **Correzioni di sicurezza** - Adobe fornisce correzioni di sicurezza tramite [patch di sicurezza](versioning-policy.md#security-patch-release) cumulative per il periodo di supporto di tre anni. Per le vulnerabilità con un punteggio CVSS (Common Vulnerability Scoring System) pari o superiore a 9,0, Adobe rilascia anche [correzioni di sicurezza critiche isolate](versioning-policy.md#isolated-critical-security-fix) facoltative.
 
 - **Hotfix**: per problemi critici di sicurezza, ad esempio vulnerabilità a zero giorni, Adobe fornisce [hotfix](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-) per tutti i clienti che utilizzano una versione supportata, anche se non si trovano nell&#39;ultima versione della patch o della patch di sicurezza. Tieni presente che un hotfix non è completo e non risolve tutti i problemi di sicurezza che verrebbero risolti con l’aggiornamento alla versione più recente.
 
 ## Supporto esteso
 
-Adobe incoraggia i clienti ad effettuare l’aggiornamento il prima possibile. Tuttavia, per fornire maggiore flessibilità nell’allineamento con i piani di aggiornamento e le esigenze aziendali, nelle versioni 2.4.6 e 2.4.7 Adobe offre ai clienti Adobe Commerce un anno di supporto aggiuntivo senza costi aggiuntivi. L’estensione per il supporto include patch di qualità e sicurezza per l’applicazione core. Il supporto esteso per le versioni Adobe Commerce 2.4.4 e 2.4.5 termina ad aprile e agosto 2026 come pianificato.
+- Adobe incoraggia i clienti ad effettuare l’aggiornamento il prima possibile. Tuttavia, per fornire maggiore flessibilità nell’allineamento con i piani di aggiornamento e le esigenze aziendali, nelle versioni 2.4.6 e 2.4.7 Adobe offre ai clienti Adobe Commerce un anno di supporto aggiuntivo senza costi aggiuntivi. L’estensione per il supporto include patch di qualità e sicurezza per l’applicazione core. Il supporto esteso per le versioni Adobe Commerce 2.4.4 e 2.4.5 termina ad aprile e agosto 2026 come pianificato.
 
 >[!NOTE]
 >
@@ -47,7 +47,16 @@ Adobe incoraggia i clienti ad effettuare l’aggiornamento il prima possibile. T
 
 ## Periodo transitorio solo titolo
 
-Un periodo transitorio una tantum e limitato nel tempo disponibile solo per le versioni 2.4.4, 2.4.5 e 2.4.6 il cui supporto esteso è terminato nel 2025 o nel 2026. Il periodo transitorio riservato alla sicurezza fornisce solo correzioni di sicurezza isolate limitate (nessuna correzione di qualità).
+Un periodo transitorio una tantum e limitato nel tempo disponibile solo per le versioni 2.4.4, 2.4.5 il cui supporto esteso è terminato nel 2025 o nel 2026 e 2.4.6 il cui supporto esteso termina il 31 agosto 2027. Il periodo transitorio di sola protezione fornisce solo correzioni di sicurezza isolate limitate (nessuna correzione di qualità) per 2.4.4 e 2.4.5 e patch di sicurezza solo -p per 2.4.6.
+
+Per Adobe Commerce 2.4.6, questo periodo va dal 1° settembre 2027 al 31 maggio 2028. Adobe continua a rilasciare patch `-p` di sola sicurezza, ad esempio `2.4.6-p24`, `2.4.6-p25` e `2.4.6-p26`, senza nuove correzioni di qualità. Il supporto Adobe Commerce non fornisce correzioni per bug funzionali inoltrati durante questo periodo.
+
+Durante questo periodo:
+
+- Adobe rilascia patch di sicurezza isolate per le versioni 2.4.4 e 2.4.5 e patch di sicurezza `-p` per la versione 2.4.6.
+- Adobe non fornisce correzioni di qualità, [!DNL Quality Patches Tool] patch o assistenza tecnica tramite il supporto Adobe Commerce.
+- La conformità PCI non è garantita. Consulta [Fine del ciclo di vita PHP e conformità PCI](#php-end-of-life-and-pci-compliance).
+- Le patch di sicurezza isolate sono disponibili solo per i clienti Adobe Commerce, non per Magento Open Source.
 
 >[!IMPORTANT]
 >
@@ -62,6 +71,8 @@ La tabella seguente mostra l’intero ciclo di vita di ogni versione di Adobe Co
 ## Timeline del supporto
 
 Le mappe della timeline di supporto supportano i periodi trimestre per trimestre per ogni riga di rilascio di Adobe Commerce. Utilizzare le tabelle fornite in precedenza in questo argomento per le date di fine esatte.
+
+Per Adobe Commerce 2.4.6, il terzo trimestre 2027 include il supporto esteso fino al 31 agosto e l’inizio del periodo transitorio di sola sicurezza il 1° settembre. Le patch `-p` per la sola protezione continuano fino al 31 maggio 2028, senza nuove correzioni di qualità.
 
 <table style="table-layout:auto">
 <thead>
@@ -128,8 +139,10 @@ Le mappe della timeline di supporto supportano i periodi trimestre per trimestre
     <td>2.4.6</td>
     <td colspan="4"></td>
     <td colspan="15" style="background-color:#67ac68;"></td>
-    <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="10"></td>
+    <td colspan="3" style="background-color:#ffd700;"></td>
+    <td style="background-color:#ffd700;">Supporto esteso fino al 31 agosto; solo sicurezza dal 1° settembre</td>
+    <td colspan="3" style="background-color:#FFBF00;">Patch "solo protezione" -p fino al 31 maggio 2028; nessuna nuova correzione di qualità</td>
+    <td colspan="2"></td>
   </tr>
   <tr>
     <td>2.4.7</td>

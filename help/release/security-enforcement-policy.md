@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Solo Adobe Commerce su Cloud 2.4.4 - 2.4.9" type="Informative" url="https://experienceleague.adobe.com/it/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo alle versioni da 2.4.4 a 2.4.9 di Adobe Commerce on Cloud"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ Il panorama della cibersicurezza sta cambiando radicalmente e i meccanismi difen
 
 In Adobe, continuiamo a impegnarci per affrontare i rischi in continua evoluzione e per garantire che i nostri clienti Adobe Commerce su Cloud siano impostati secondo i più elevati standard di sicurezza. Ciò include:
 
-1. Correzioni di sicurezza isolate mensili per una protezione più rapida e prevedibile da vulnerabilità critiche
+1. Versioni mensili delle patch di sicurezza e correzioni di sicurezza critiche isolate per una protezione più rapida e prevedibile contro vulnerabilità critiche
 
 2. Pacchetto Patch cloud per Commerce per garantire la distribuzione di patch e hotfix Adobe che migliorano l’integrazione con gli ambienti Cloud e consentono di risolvere rapidamente i problemi critici
 
@@ -156,8 +156,8 @@ Nella tabella seguente trovi le azioni richieste per la versione di Adobe Commer
 
 | Versione corrente di Adobe Commerce su Cloud | Azione richiesta | Scadenza |
 | --- |--- |--- |
-| Versione 2.4.4 o 2.4.5 | Effettua l’aggiornamento alla versione 2.4.9 di Adobe Commerce on Cloud (o alla versione più recente) o esegui la migrazione a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: fino al 31 maggio 2027 le versioni 2.4.4 e 2.4.5 riceveranno solo correzioni di sicurezza isolate e limitate per l’applicazione di base. Non sono inclusi correzioni di qualità, supporto della compatibilità per le dipendenze delle applicazioni (ad esempio, PHP) o aggiornamenti delle dipendenze della piattaforma. Consulta [Criteri del ciclo di vita](/help/release/lifecycle-policy.md) di Adobe. | 1 giugno 2027 |
-| Versione 2.4.6 o 2.4.7 | Effettua l’aggiornamento a Adobe Commerce on Cloud versione 2.4.9 (o alla versione più recente) o esegui la migrazione a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: la versione 2.4.6 riceverà il supporto esteso fino al 30 agosto 2027 e riceverà solo correzioni di sicurezza limitate e isolate per l’applicazione di base fino al 31 maggio 2028. La versione 2.4.7 riceverà il supporto standard fino al 31 maggio 2027 e il supporto esteso fino al 31 maggio 2028. Consulta [Criteri del ciclo di vita](/help/release/lifecycle-policy.md) di Adobe. | 1 giugno 2028 |
+| Versione 2.4.4 o 2.4.5 | Effettua l’aggiornamento alla versione 2.4.9 di Adobe Commerce on Cloud (o alla versione più recente) o esegui la migrazione a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: fino al 31 maggio 2027 le versioni 2.4.4 e 2.4.5 riceveranno solo patch di sicurezza isolate limitate per l’applicazione di base. Non sono inclusi correzioni di qualità, supporto della compatibilità per le dipendenze delle applicazioni (ad esempio, PHP) o aggiornamenti delle dipendenze della piattaforma. Consulta [Criteri del ciclo di vita](/help/release/lifecycle-policy.md) di Adobe. | 1 giugno 2027 |
+| Versione 2.4.6 o 2.4.7 | Effettua l’aggiornamento alla versione 2.4.9 di Adobe Commerce on Cloud (o alla versione più recente) o esegui la migrazione a [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: la versione 2.4.6 riceverà il supporto esteso fino al 31 agosto 2027 e le patch -p di sola sicurezza per l’applicazione di base verranno ricevute fino al 31 maggio 2028. La versione 2.4.7 riceverà il supporto standard fino al 31 maggio 2027 e il supporto esteso fino al 31 maggio 2028. Consulta [Criteri del ciclo di vita](/help/release/lifecycle-policy.md) di Adobe. | 1 giugno 2028 |
 | Versione 2.4.8 o 2.4.9 | Non è necessaria alcuna azione di aggiornamento della versione di Adobe Commerce su Cloud. Le scadenze relative alle dipendenze software di terze parti nell&#39;azione 1 sono ancora valide.<br>Motivo: non è stata impostata alcuna scadenza. | Non applicabile |
 
 #### Passaggio 2: determinare il percorso di aggiornamento o migrazione

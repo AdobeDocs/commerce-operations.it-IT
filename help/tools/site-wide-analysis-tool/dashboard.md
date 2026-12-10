@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '867'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # [!UICONTROL Dashboard]
@@ -32,7 +32,7 @@ I consigli includono descrizione, consigli, impatto sul sito, causa principale, 
 [!UICONTROL Upgrade Compatibility Tool] ti consente di identificare quando sono state apportate modifiche al codice di base alle funzioni personalizzate.
 
 * **[!UICONTROL Security Center Widget]**: visualizza informazioni sulla sicurezza per il sito.
-Le informazioni sulla sicurezza visualizzate includono [Tech [!DNL Stack] Conformità versione con [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=it), [Adobe Security Bulletin](https://helpx.adobe.com/it/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=it), and [[!DNL Site-Wide Analysis Tool] Consigli sulla sicurezza delle best practice](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=it).<br>
+Le informazioni sulla sicurezza visualizzate includono [Tech [!DNL Stack] Conformità versione con [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=it), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=it), and [[!DNL Site-Wide Analysis Tool] Consigli sulla sicurezza delle best practice](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=it).<br>
 [[!UICONTROL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=it) esegue il monitoraggio dei siti di Adobe Commerce per individuare eventuali rischi per la sicurezza. È in grado di rilevare in modo proattivo ed efficiente il malware nei negozi commerciali e avvisare i commercianti in caso di rischi per la sicurezza, malware o minacce, nonché di identificare patch e aggiornamenti mancanti di Adobe Commerce.
 
 * **[!UICONTROL Extensions]**: visualizza le estensioni attualmente installate nell&#39;istanza Adobe Commerce. [Adobe Commerce Marketplace](https://commercemarketplace.adobe.com//extensions.html) fornisce informazioni, se disponibili, per le estensioni elencate.

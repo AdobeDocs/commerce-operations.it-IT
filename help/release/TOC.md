@@ -4,10 +4,10 @@ user-guide-description: Accedere a tutte le informazioni sulla versione per le p
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # Informazioni sulla versione {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - Pianificazione e criteri {#planning}
   - [Ciclo di vita](lifecycle-policy.md)
   - [Azioni necessarie e scadenze per proteggere gli ambienti Commerce](security-enforcement-policy.md)
-  - [Criterio di applicazione patch isolato di sicurezza mensile](monthly-isolated-security-patches.md)
+  - [Criterio di applicazione patch di sicurezza](security-patching-policy.md)
   - [Criterio di controllo delle versioni](versioning-policy.md)
   - [Pianificazione della versione](schedule.md)
 - [Funzioni per versione](features.md)
