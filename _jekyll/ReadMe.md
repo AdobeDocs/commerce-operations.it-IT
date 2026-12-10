@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # Panoramica
 
 Questo progetto utilizza le attività Rake per automatizzare parti del flusso di lavoro della documentazione. La maggior parte delle attività sono condivise tra gli archivi documenti di ExL Commerce e provengono dal gem [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks). Di seguito sono riportate alcune attività specifiche di questo archivio.
@@ -101,6 +89,34 @@ Le righe corrispondenti, i duplicati, le intestazioni di progetto in testo norma
 L&#39;input deve esistere già. Eseguire `bundle exec rake whatsnew_consolidated` separatamente quando si desidera aggiornarlo. L’attività di feedback non recupera il contenuto remoto, non legge la configurazione del progetto e non rigenera il relativo input.
 
 L’input mancante o non valido non riesce l’attività senza sostituire un’inclusione filtrata esistente. Il file di input non viene mai modificato e l’output filtrato viene pubblicato atomicamente.
+
+### `check_product_availability_versions`
+
+Verifica le versioni dell&#39;estensione e del servizio in [`_data/product-availability.yml`](_data/product-availability.yml) rispetto alle relative note sulla versione collegate. Utilizzare questa attività per aggiornare i dati sulla disponibilità del prodotto e identificare le voci che richiedono la revisione manuale.
+
+Viene aggiornata solo la versione nella riga di supporto di ogni prodotto contrassegnata `(latest)`. Le versioni in tutte le altre righe di supporto rimangono invariate.
+
+**Utilizzo:**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+L’attività non accetta argomenti e richiede l’accesso di rete alle note sulla versione collegate. Controlla ogni voce in `extensions` e `services` utilizzando il relativo URL `docs.Release Notes` e la riga di supporto il cui valore `core` contiene `latest`.
+
+La versione corrente deve contenere solo un numero di versione in due o tre parti, ad esempio `1.2` o `1.2.3`. L&#39;attività richiede l&#39;URL delle note sulla versione con un suffisso `.md`, senza alcun frammento. Dopo aver saltato la prima intestazione, utilizza il primo numero di versione in un&#39;intestazione che non contiene un marcatore alfa o beta.
+
+> **Nota:** quando aggiungi una nuova estensione o un nuovo servizio, imposta `docs.Release Notes` su una pagina che includa il numero di versione più recente in un&#39;intestazione dopo il titolo della pagina. Gli esempi di intestazione supportati includono `## Version 1.2.3`, `## Live Search 4.7.2` e `### 2.15.0`. L’attività richiede le intestazioni della versione in ordine di novità. Impossibile rilevare un numero di versione solo nel corpo del testo o in una tabella. Ad esempio, controllare le voci esistenti dell&#39;estensione e del servizio in [`_data/product-availability.yml`](_data/product-availability.yml) e le relative note sulla versione collegate.
+
+**Output:**
+
+- Aggiorna `version` immediatamente dopo la riga di supporto di `(latest)` di ciascun prodotto quando la versione rilevata è diversa. Questo è un controllo delle differenze, non un confronto tra versioni più recenti.
+- Mantiene altre righe di supporto, commenti e formattazione nel file di dati.
+- Scrive `tmp/product-availability-report.md` e stampa il report nella console, incluse le modifiche alla versione e le voci che richiedono la revisione manuale.
+
+Gli URL con note sulla versione mancanti, le versioni correnti inutilizzabili, gli errori di recupero e le note sulla versione senza una versione rilevabile lasciano la voce interessata invariata e vengono visualizzati nel rapporto. Queste voci non falliscono l&#39;attività, quindi controlla il rapporto anche quando il comando ha esito positivo.
+
+L’attività aggiorna solo i dati e il rapporto YAML. La disponibilità del prodotto non viene rigenerata e include.
 
 ### `get_released_versions`
 
