@@ -35,12 +35,12 @@ QPT è destinato alla risoluzione mirata dei problemi, non alla manutenzione in 
 
 QPT non sostituisce gli aggiornamenti di Adobe Commerce, le procedure di aggiornamento della sicurezza o lo sviluppo personalizzato.
 
-Guarda il [video tecnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) per scoprire come utilizzare lo strumento Patch di qualità.
+Guarda il [video tecnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=it) per scoprire come utilizzare lo strumento Patch di qualità.
 
 >[!INFO]
 >
 >Consulta [Applicare singole patch](#apply-individual-patches) per istruzioni sull&#39;applicazione delle patch ai progetti Adobe Commerce.
->Vedere [[!DNL Quality Patches Tool]: Ricerca di patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) per visualizzare le patch rilasciate e le relative versioni supportate di Adobe Commerce.
+>Vedere [[!DNL Quality Patches Tool]: Ricerca di patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it) per visualizzare le patch rilasciate e le relative versioni supportate di Adobe Commerce.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Le patch disponibili sono determinate da:
 
 | Tipo | Descrizione |
 |--- |--- |
-| Facoltativo | Tutte le patch del pacchetto [!DNL Quality Patches Tool] e del pacchetto [Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) sono facoltative per le installazioni di Adobe Commerce. |
+| Facoltativo | Tutte le patch del pacchetto [!DNL Quality Patches Tool] e del pacchetto [Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=it) sono facoltative per le installazioni di Adobe Commerce. |
 | Obsoleto | Un cerotto che non è più raccomandato per l’uso ed è stato in genere sostituito da un cerotto alternativo. Se ha applicato la patch, si consiglia di ripristinarla. Una volta ripristinata, la patch viene rimossa dalla tabella di stato. |
 
 ### Stato patch
@@ -112,7 +112,7 @@ Le patch disponibili sono determinate da:
 
 >[!WARNING]
 >
->Eseguire il test delle patch in un ambiente di sviluppo o di staging prima della distribuzione in produzione. Creare un backup prima di applicare le patch. Vedere [Eseguire il backup e il rollback del file system, del supporto e del database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Eseguire il test delle patch in un ambiente di sviluppo o di staging prima della distribuzione in produzione. Creare un backup prima di applicare le patch. Vedere [Eseguire il backup e il rollback del file system, del supporto e del database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=it).
 
 Prima di applicare una patch, esaminare la descrizione della patch per determinare se il problema influisce sull&#39;ambiente.
 
@@ -142,7 +142,7 @@ Dopo aver applicato una patch, pulisci la cache prima di convalidare le modifich
 
 >[!WARNING]
 >
->Prima di implementare la patch nell’ambiente di sviluppo o di staging, verifica il ripristino della patch nell’ambiente di produzione. Creare un backup prima di ripristinare le patch. Vedere [Eseguire il backup e il rollback del file system, del supporto e del database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Prima di implementare la patch nell’ambiente di sviluppo o di staging, verifica il ripristino della patch nell’ambiente di produzione. Creare un backup prima di ripristinare le patch. Vedere [Eseguire il backup e il rollback del file system, del supporto e del database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=it).
 
 Per ripristinare una singola patch, eseguire il comando seguente dove `ACP2E-XXXX` è l&#39;ID patch specificato nella tabella di stato:
 

@@ -52,4 +52,4 @@ Dopo aver installato lo strumento, è possibile verificare la disponibilità di 
 * Note sulla versione dello strumento Patch di qualità {#quality-patches-tool-release-notes}
   * [Note sulla versione dello strumento Patch di qualità v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Note sulla versione dello strumento Patch di qualità v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it)
