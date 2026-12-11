@@ -613,7 +613,7 @@ _ACP2E-4104_
 
 _ACP2E-4162 - [Contributo codice GitHub](https://github.com/magento/magento2/commit/ee918f0d)_
 
-#### [In locale] Nuovi ordini, società o clienti creati automaticamente inclusi nell&#39;ambito &quot;Seleziona tutto&quot; durante il processo di selezione
+#### [In locale] Nuovi ordini, società o clienti creati automaticamente inclusi nell&#39;ambito &quot;Select All&quot; durante il processo di selezione
 
 È stato risolto il problema che causava l&#39;eliminazione involontaria di tutti i record da parte della selezione manuale di tutti i record in una pagina non aggiornata della griglia di amministrazione durante l&#39;esecuzione di azioni di massa. In precedenza, la griglia passava automaticamente alla modalità &quot;seleziona tutto&quot; internamente quando il numero di elementi selezionati corrispondeva al conteggio totale, causando azioni di massa per influenzare tutti i record invece di solo quelli selezionati in modo esplicito.
 
@@ -1822,7 +1822,7 @@ _ACP2E-3949_
 
 #### [Cloud] La pagina di reso dell&#39;ordine per la riga di prodotto del bundle viene deselezionata automaticamente
 
-In precedenza, per il prodotto bundle Spedisci insieme - Ritorno nella vista griglia del pannello di amministrazione, era disponibile l’opzione &quot;Seleziona articoli&quot;, che creava confusione per l’opzione Spedisci insieme del prodotto del bundle. Dopo l&#39;applicazione di questa correzione, per le spedizioni di prodotti in bundle non è più disponibile l&#39;opzione &quot;Seleziona articoli&quot;.
+In precedenza, per il prodotto bundle Spedisci insieme - Ritorno nella visualizzazione griglia del pannello di amministrazione, era disponibile l’opzione &quot;Select Items&quot;, che creava confusione per l’opzione Spedisci insieme del prodotto del bundle. Dopo l&#39;applicazione di questa correzione, per le spedizioni di prodotti bundle, non è più disponibile l&#39;opzione &quot;Select items&quot; (Articoli).
 
 _ACP2E-4180_
 
@@ -3892,7 +3892,7 @@ _ACP2E-4720 - [Contributo codice GitHub](https://github.com/magento/magento2/com
 
 #### Problema con la selezione di opzioni semplici durante la restituzione di prodotti bundle
 
-In precedenza, prima dell’implementazione di questa correzione, per i prodotti in bundle con l’opzione di spedire gli articoli separatamente per le restituzioni, la funzione &quot;Seleziona articoli&quot; apriva il blocco popup solo per la prima volta. Dopo aver selezionato o chiuso il blocco popup, non veniva aperto tutte le volte che veniva chiamata la funzione &quot;Seleziona elementi&quot;. Tuttavia, dopo aver applicato questa correzione, il problema è stato risolto e la funzione ora funziona come previsto.
+In precedenza, prima dell’implementazione di questa correzione, per i prodotti in bundle con l’opzione di spedire gli articoli separatamente per le restituzioni, la funzione &quot;Select Items&quot; apriva il blocco popup solo per la prima volta. Dopo aver selezionato o chiuso il blocco popup, non lo apriva tutte le volte che veniva chiamata la funzione &quot;Select Items&quot; (Elementi). Tuttavia, dopo aver applicato questa correzione, il problema è stato risolto e la funzione ora funziona come previsto.
 
 _ACP2E-4407_
 
@@ -4157,7 +4157,7 @@ _ACP2E-4226_
 
 #### Impossibile spostarsi tra siti Web nell&#39;anteprima di aggiornamento pianificazione
 
-Prima di questa correzione, l’anteprima dell’aggiornamento pianificato si interromperebbe quando si tenta di visualizzare in anteprima il contenuto per gli archivi con domini personalizzati. Dopo questa correzione, i domini store personalizzati possono essere visualizzati in anteprima così come sono e spostati all’interno dell’iframe di anteprima. La correzione riguarda prodotti, categorie, pagine CMS e blocchi CMS e supporta i collegamenti di navigazione tramite `{{store url}}` tag di markup, come documentato in [Variabili Adobe Commerce e tag di markup](https://experienceleague.adobe.com/it/docs/commerce-admin/systems/variables/markup-tags).
+Prima di questa correzione, l’anteprima dell’aggiornamento pianificato si interromperebbe quando si tenta di visualizzare in anteprima il contenuto per gli archivi con domini personalizzati. Dopo questa correzione, i domini store personalizzati possono essere visualizzati in anteprima così come sono e spostati all’interno dell’iframe di anteprima. La correzione riguarda prodotti, categorie, pagine CMS e blocchi CMS e supporta i collegamenti di navigazione tramite `{{store url}}` tag di markup, come documentato in [Variabili Adobe Commerce e tag di markup](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/variables/markup-tags).
 
 _ACP2E-4308 - [Contributo codice GitHub](https://github.com/magento/magento2/commit/0a3b7032)_
 
