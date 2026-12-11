@@ -19,26 +19,32 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
+source-git-commit: 5219b4574e819db7cb72abdbdfbe30a562e9120c
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 # [!DNL Quality Patches Tool]: strumento self-service per patch di qualità
 
-[!DNL Quality Patches Tool] consente di applicare, ripristinare e visualizzare informazioni generali sulle patch di qualità disponibili per la versione installata di Adobe Commerce (sia on-premise che su infrastruttura cloud) o Magento Open Source.
+[!DNL Quality Patches Tool] consente di trovare, applicare, ripristinare e rivedere le patch di qualità disponibili per la versione installata di Adobe Commerce (infrastruttura locale o cloud) o Magento Open Source.
 
-Questo strumento consente di risolvere in modo più rapido i problemi in modalità self-service, consentendo di applicare facilmente le patch suggerite dal supporto Adobe Commerce per i problemi che potrebbero verificarsi con Adobe Commerce.
+Lo strumento consente una risoluzione autonoma più rapida dei problemi, aiutandoti ad applicare le patch suggerite dal supporto Adobe Commerce per i problemi che influiscono sull’installazione.
+
+QPT completa il normale ciclo di rilascio di Adobe Commerce. Distribuisce una serie mirata di correzioni selezionate per un ampio impatto sulla base degli esercenti al di fuori delle versioni pianificate dei prodotti.
+
+Singole correzioni di bug potrebbero non essere disponibili tramite QPT. Lo strumento è destinato alla risoluzione mirata dei problemi, non alla manutenzione in corso. Per una strategia di correzione della qualità a lungo termine, effettua l’aggiornamento all’ultima versione supportata di Adobe Commerce.
+
+Le patch QPT risolvono i problemi di qualità e non sostituiscono gli aggiornamenti di sicurezza richiesti. Prima di applicare una patch, mantenere aggiornata l&#39;installazione con la versione della patch di sicurezza applicabile e seguire i [criteri di applicazione delle patch di sicurezza di Adobe Commerce](/help/release/security-patching-policy.md).
 
 >[!NOTE]
 >
->Utilizza lo strumento per inserire le correzioni di qualità necessarie solo caso per caso e non come approccio a lungo termine per la gestione del codice Adobe Commerce e Magento Open Source. L’aggiornamento alla versione più recente di Adobe Commerce o Magento Open Source è ancora il metodo migliore per risolvere i problemi di qualità e dovrebbe avere la priorità.
+>Utilizza il QPT per risolvere specifici problemi di qualità caso per caso. Dai priorità all’aggiornamento alla versione più recente supportata di Adobe Commerce o Magento Open Source per risolvere i problemi di qualità e mantenere l’installazione.
 
 ## Ottieni e utilizza [!DNL Quality Patches Tool]
 
-Lo strumento è disponibile come pacchetto del compositore. Per Adobe Commerce sull’infrastruttura cloud, il pacchetto è incluso nel pacchetto ECE-Tools.
+Lo strumento è disponibile come pacchetto Compositore. Per Adobe Commerce sull’infrastruttura cloud, il pacchetto è incluso nel pacchetto ECE-Tools.
 
-Dopo aver installato lo strumento, è possibile verificare la disponibilità di patch e applicarle o ripristinarle in qualsiasi momento.
+Dopo aver installato lo strumento, è possibile verificare la disponibilità di patch e applicarle o ripristinarle in base alle esigenze.
 
 ## Lettura correlata
 
@@ -46,3 +52,4 @@ Dopo aver installato lo strumento, è possibile verificare la disponibilità di 
 * Note sulla versione dello strumento Patch di qualità {#quality-patches-tool-release-notes}
   * [Note sulla versione dello strumento Patch di qualità v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Note sulla versione dello strumento Patch di qualità v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+  * [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it)
