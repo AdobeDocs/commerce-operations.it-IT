@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11933'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,11 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367: frammentazione della cache a pagina intera per i visitatori guest che corrispondono a un segmento di clienti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346: il tempo di risposta della mutazione UpdateCustomerV2 aumenta con il conteggio degli indirizzi del cliente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457: l&#39;estrazione non riesce e Manage Stock è disabilitato durante l&#39;elaborazione dell&#39;ordine concorrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
+      - [ACP2E-5379: errore durante l’anteprima di un modello e-mail con variabili](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510: l&#39;indicizzatore non passa all&#39;aggiornamento in base alla pianificazione. Errore di tabella del registro delle modifiche mancante](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305: errore di deprecazione PHP 8.5 durante la creazione o la modifica di un&#39;aliquota](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257: aggiunta lenta al carrello con cataloghi condivisi nei negozi con cataloghi di prodotti di grandi dimensioni](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320: l’aggiornamento parziale del cliente tramite API ripristina gli attributi ai valori predefiniti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
