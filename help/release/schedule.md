@@ -1,6 +1,6 @@
 ---
 title: Pianificazione rilascio patch
-description: Scopri quando Adobe prevede di rilasciare patch di sicurezza mensili, correzioni di sicurezza isolate e altre patch per ogni riga di rilascio di Adobe Commerce supportata.
+description: Scopri quando Adobe prevede di rilasciare mensilmente patch di sicurezza, correzioni di sicurezza critiche isolate e altre patch per ogni riga di rilascio di Adobe Commerce supportata.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: c5e6aef5f744a04cbdfc0e7373150e1161875c45
+source-git-commit: 9fc4df3f46ed65affd2994085f784a795bd3b35d
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1027'
 ht-degree: 3%
 ---
 
@@ -27,7 +27,7 @@ Lo scopo di questa pianificazione è quello di fornire le date in cui Adobe pian
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulle nuove funzioni, sull&#39;infrastruttura cloud e sulle versioni di estensibilità, consulta la [documentazione sulla versione di Adobe Commerce Services](https://experienceleague.adobe.com/it/docs/commerce/user-guides/release-information/release-notes-all).
+>Per ulteriori informazioni sulle nuove funzioni, sull&#39;infrastruttura cloud e sulle versioni di estensibilità, consulta la [documentazione sulla versione di Adobe Commerce Services](https://experienceleague.adobe.com/en/docs/commerce/user-guides/release-information/release-notes-all).
 
 Oltre alle patch di qualità, sicurezza e versione beta pianificate elencate in questa pagina, Adobe fornisce l&#39;accesso a [singole patch](versioning-policy.md#individual-patch) tramite lo strumento [Patch di qualità](../tools/quality-patches-tool/usage.md). Lo strumento consente di applicare, ripristinare e visualizzare informazioni generali su tutte le singole patch disponibili per la versione installata di Adobe Commerce.
 
@@ -85,22 +85,22 @@ Per ulteriori informazioni, vedere i calendari seguenti. Le versioni nell’ambi
 
 +++Visualizzare il calendario 2027 come tabella
 
-È possibile rilasciare ogni mese, da gennaio a ottobre, correzioni di sicurezza critiche isolate per le righe di rilascio nel supporto standard o esteso.
+Le correzioni di sicurezza critiche isolate possono essere rilasciate quando applicabili per le linee di rilascio nel supporto standard o esteso.
 
-| Data di rilascio | Versione | Patch di sicurezza | Patch di sicurezza isolate |
-| --- | --- | --- | --- |
-| Gennaio 12 | Nessuno | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| 8 febbraio | Nessuno | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| 9 marzo | Nessuno | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| Aprile 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| Maggio 11 | Nessuno | 2,4,9-p5, 2,4,8-p10, 2,4,7-p15, 2,4,6-p20 | 2.4.5, 2.4.4 |
-| 8 giugno | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Nessuno |
-| Luglio 13 | Nessuno | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Nessuno |
-| 10 agosto | Nessuno | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Nessuno |
-| 14 settembre | Nessuno | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Nessuno |
-| 12 ottobre | Nessuno | 2.4.10-p4, 2,4,9-p10, 2,4,8-p15, 2,4,7-p20, 2,4,6-p25 | Nessuno |
-| Novembre 9 | | Nessuno | Nessuno |
-| Dicembre 14 | | Nessuno | Nessuno |
+| Data di rilascio | Versione | Patch di sicurezza | Patch di sicurezza isolate | Correzioni di sicurezza critiche isolate |
+| --- | --- | --- | --- | --- |
+| Gennaio 12 | Nessuno | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | Se applicabile |
+| 8 febbraio | Nessuno | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | Se applicabile |
+| 9 marzo | Nessuno | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | Se applicabile |
+| Aprile 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | Se applicabile |
+| Maggio 11 | Nessuno | 2,4,9-p5, 2,4,8-p10, 2,4,7-p15, 2,4,6-p20 | 2.4.5, 2.4.4 | Se applicabile |
+| 8 giugno | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Nessuno | Se applicabile |
+| Luglio 13 | Nessuno | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Nessuno | Se applicabile |
+| 10 agosto | Nessuno | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Nessuno | Se applicabile |
+| 14 settembre | Nessuno | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Nessuno | Se applicabile |
+| 12 ottobre | Nessuno | 2.4.10-p4, 2,4,9-p10, 2,4,8-p15, 2,4,7-p20, 2,4,6-p25 | Nessuno | Se applicabile |
+| Novembre 9 | Nessuno | Nessuno | Nessuno | Se applicabile |
+| Dicembre 14 | Nessuno | Nessuno | Nessuno | Se applicabile |
 
 +++
 
