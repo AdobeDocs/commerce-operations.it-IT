@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
+source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -69,7 +69,7 @@ QPT v1.1.87 include le seguenti patch:
 1. **AC-17867**: è stato risolto il problema che causava l&#39;interruzione del funzionamento delle configurazioni legacy di [!DNL Redis], [!DNL Valkey], file e cache L1/L2 dopo l&#39;aggiornamento ad Adobe Commerce 2.4.9.
 1. **ACP2E-5167**: è stato risolto il problema che causava l&#39;annullamento della validità dell&#39;indicizzatore [!DNL Customer Grid] durante la distribuzione anche se la configurazione non era cambiata, causando un&#39;inutile reindicizzazione completa.
 1. **ACP2E-5252**: è stato risolto il problema per cui il salvataggio di un prodotto per una visualizzazione archivio specifica come utente amministratore con autorizzazioni limitate può disabilitare il prodotto, anche se il suo stato è configurato nell&#39;ambito globale e non è stato modificato.
-1. **ACP2E-5257**: è stato risolto il problema che rallenta l&#39;aggiunta di un prodotto al carrello per i clienti che utilizzano cataloghi condivisi, in particolare nei negozi con cataloghi di prodotti di grandi dimensioni o con molte assegnazioni di cataloghi condivisi.
+1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: è stato risolto il problema che rallenta l&#39;aggiunta di un prodotto al carrello per i clienti che utilizzano cataloghi condivisi, in particolare nei negozi con cataloghi di prodotti di grandi dimensioni o con molte assegnazioni di cataloghi condivisi.
 1. **ACP2E-5278**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per [!DNL Advanced Reporting].
 1. **ACP2E-5305**: è stato risolto il problema relativo alla visualizzazione di un errore di deprecazione PHP 8.5 durante la creazione o la modifica di un&#39;aliquota fiscale.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: è stato risolto il problema relativo al ripristino degli attributi del cliente con valori predefiniti tramite un aggiornamento parziale dell&#39;account cliente tramite l&#39;API, anche quando tali attributi non sono inclusi nella richiesta.
