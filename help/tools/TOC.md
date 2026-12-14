@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 27b71f5beee6d93623d84de57c18c644da089ebd
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
-source-wordcount: '11786'
+source-wordcount: '11814'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5305: errore di deprecazione PHP 8.5 durante la creazione o la modifica di un&#39;aliquota](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
+      - [ACP2E-5257: aggiunta lenta al carrello con cataloghi condivisi nei negozi con cataloghi di prodotti di grandi dimensioni](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320: l’aggiornamento parziale del cliente tramite API ripristina gli attributi ai valori predefiniti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
   - [Verifica la patch per il problema Adobe Commerce con lo strumento Quality Patches](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - Riferimento per gli strumenti della riga di comando {#cli-reference}
