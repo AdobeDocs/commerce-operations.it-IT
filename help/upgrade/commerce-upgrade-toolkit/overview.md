@@ -97,4 +97,4 @@ Se l&#39;individuazione in tempo reale non è ancora approvata o disponibile, `/
 - [Guida alla configurazione di Toolkit](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [Segnalare un problema del toolkit](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-Non includere codice cliente, credenziali, dati personali o materiale riservato in questioni pubbliche. Segnala le vulnerabilità sospette tramite [il canale di segnalazione della sicurezza di Adobe](https://helpx.adobe.com/security/alertus.html).
+Non includere codice cliente, credenziali, dati personali o materiale riservato in questioni pubbliche. Segnala le vulnerabilità sospette tramite [il canale di segnalazione della sicurezza di Adobe](https://helpx.adobe.com/it/security/alertus.html).

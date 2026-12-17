@@ -109,4 +109,4 @@ Per le installazioni conservate e la pulizia legacy interrotta, seguire le [istr
 
 Segnala problemi del toolkit riproducibili e non sensibili nell&#39;archivio [toolkit](https://github.com/adobe/commerce-upgrade-toolkit/issues). Includere la versione del toolkit, l&#39;agente di codifica, il sistema operativo all&#39;interno della shell di sviluppo, le versioni di runtime e una descrizione bonificata del passaggio non riuscito.
 
-Non allegare origini cliente, acquisizioni non elaborate, segreti o configurazioni riservate. Utilizza il [canale di reporting per la sicurezza di Adobe](https://helpx.adobe.com/security/alertus.html) per rilevare potenziali vulnerabilità.
+Non allegare origini cliente, acquisizioni non elaborate, segreti o configurazioni riservate. Utilizza il [canale di reporting per la sicurezza di Adobe](https://helpx.adobe.com/it/security/alertus.html) per rilevare potenziali vulnerabilità.
