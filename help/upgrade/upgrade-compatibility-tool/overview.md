@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # Panoramica della guida
@@ -36,6 +36,8 @@ Questa guida è destinata agli amministratori e ai tecnici del software di Adobe
 - Integrazione di [!DNL Upgrade Compatibility Tool] con [[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md).
 - Configurazione di esecuzione nel plug-in [PHPStorm di Magento](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md).
 
+Per gli aggiornamenti guidati dall&#39;intelligenza artificiale di Adobe Commerce su infrastrutture cloud (PaaS), utilizza [Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md), attualmente disponibile in versione beta. Il toolkit utilizza i risultati di [!DNL Upgrade Compatibility Tool] (UCT) per supportare la valutazione dell&#39;aggiornamento, la pianificazione e le modifiche approvate dagli sviluppatori. Integra la tecnologia UCT invece di sostituirla.
+
 ## Flusso di lavoro
 
 Il diagramma seguente mostra i possibili flussi di lavoro durante l&#39;esecuzione di [!DNL Upgrade Compatibility Tool]:
@@ -46,7 +48,7 @@ Diagramma ![[!DNL Upgrade Compatibility Tool]](../../assets/upgrade-guide/uct-di
 
 Guarda questo video per saperne di più su [!DNL Upgrade Compatibility Tool]:
 
->[!VIDEO](https://video.tv.adobe.com/v/344384?captions=ita&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/341245?quality=12)
 
 ## Contribuisci a migliorare [!DNL Upgrade Compatibility Tool]
 
