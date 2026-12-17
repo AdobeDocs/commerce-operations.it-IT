@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '777'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -67,7 +67,7 @@ Questa sottosezione fornisce una descrizione dettagliata dei problemi risolti da
 QPT v1.1.87 include le seguenti patch:
 
 1. **AC-17867**: è stato risolto il problema che causava l&#39;interruzione del funzionamento delle configurazioni legacy di [!DNL Redis], [!DNL Valkey], file e cache L1/L2 dopo l&#39;aggiornamento ad Adobe Commerce 2.4.9.
-1. **ACP2E-5167**: è stato risolto il problema che causava l&#39;annullamento della validità dell&#39;indicizzatore [!DNL Customer Grid] durante la distribuzione anche se la configurazione non era cambiata, causando un&#39;inutile reindicizzazione completa.
+1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: è stato risolto il problema che causava l&#39;annullamento della validità dell&#39;indicizzatore [!DNL Customer Grid] durante la distribuzione anche se la configurazione non era cambiata, causando un&#39;inutile reindicizzazione completa.
 1. **ACP2E-5252**: è stato risolto il problema per cui il salvataggio di un prodotto per una visualizzazione archivio specifica come utente amministratore con autorizzazioni limitate può disabilitare il prodotto, anche se il suo stato è configurato nell&#39;ambito globale e non è stato modificato.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: è stato risolto il problema che rallenta l&#39;aggiunta di un prodotto al carrello per i clienti che utilizzano cataloghi condivisi, in particolare nei negozi con cataloghi di prodotti di grandi dimensioni o con molte assegnazioni di cataloghi condivisi.
 1. **ACP2E-5278**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per [!DNL Advanced Reporting].
@@ -80,18 +80,19 @@ QPT v1.1.87 include le seguenti patch:
 1. **ACP2E-5390**: sono stati risolti i problemi relativi alla gestione degli URL delle categorie, inclusi i percorsi URL obsoleti di visualizzazione archivio dopo le modifiche della chiave URL, gli aggiornamenti del percorso URL non corretti durante la reimpostazione delle chiavi URL su **[!UICONTROL Use Default Value]**, gli errori durante lo spostamento delle categorie negli archivi con un numero elevato di riscritture URL e i ricalcoli del percorso URL mancanti per le categorie spostate e le relative sottocategorie.
 1. **ACP2E-5326**: è stato risolto il problema per cui se si ripristina il valore predefinito della chiave URL di una categoria padre per una visualizzazione archivio, i percorsi degli URL della sottocategoria vengono ignorati, anche quando corrispondono ai valori utilizzati per tutte le visualizzazioni archivio, a meno che una sottocategoria non disponga di una propria sostituzione della chiave URL.
 1. **ACP2E-5411**: è stato risolto il problema che causava la revoca imprevista dei token di accesso attivi di un utente della società quando salvava le informazioni sull&#39;account.
-1. **ACP2E-5441**: è stato corretto il problema per cui i prezzi dei prodotti GraphQL vengono restituiti senza imposte quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** sono entrambi impostati su `Including Tax`.
+1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: è stato corretto il problema per cui i prezzi dei prodotti GraphQL vengono restituiti senza imposte quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** sono entrambi impostati su `Including Tax`.
+1. **ACP2E-5457**: è stato risolto il problema che impediva ai clienti di completare l&#39;estrazione dei prodotti quando **[!UICONTROL Manage Stock]** è disabilitato durante l&#39;elaborazione di ordini simultanei.
+1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: è stato risolto il problema che poteva causare un timeout di attesa del blocco durante l&#39;elaborazione simultanea delle autorizzazioni della categoria durante l&#39;aggiornamento di un catalogo condiviso.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: è stato risolto il problema che impediva ai clienti di completare l&#39;estrazione dei prodotti quando **[!UICONTROL Manage Stock]** è disabilitato durante l&#39;elaborazione di ordini simultanei.
-1. **ACP2E-5477**: è stato risolto il problema che poteva causare un timeout di attesa del blocco durante l&#39;elaborazione simultanea delle autorizzazioni della categoria durante l&#39;aggiornamento di un catalogo condiviso.
 1. **ACP2E-5496**: è stato risolto il problema che causava la visualizzazione della tariffa di spedizione originale anziché dell&#39;importo di spedizione di $0,00 negoziato nel riepilogo dell&#39;ordine per un preventivo negoziabile.
 1. **ACP2E-5498**: è stato risolto il problema che causava il rifiuto delle richieste di GraphQL di impostare gli indirizzi di fatturazione o spedizione in un carrello quando il numero di telefono veniva omesso, anche quando **[!UICONTROL Show Telephone]** era impostato su `Optional`.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: è stato risolto il problema che impediva il passaggio di un indicizzatore da **[!UICONTROL Update on Save]** a **[!UICONTROL Update by Schedule]** e causava l&#39;errore di mancanza di una tabella del log delle modifiche richiesta.
 1. **ACP2E-5522**: è stato risolto il problema che impediva alla mutazione GraphQL `updateCustomerV2` di salvare i valori degli attributi personalizzati del cliente per i clienti su siti Web non predefiniti quando l&#39;intestazione `X-Adobe-Company` è inclusa nella richiesta.
-1. **ACP2E-5532**: è stato risolto il problema relativo alla lentezza con cui le operazioni del carrello GraphQL rispondono nei negozi che hanno molti segmenti di clienti e sconti delle regole di prezzo del carrello basati sui segmenti di clienti e non vengono aggiornati quando i prodotti qualificati vengono aggiunti o rimossi dal carrello.
+1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: è stato risolto il problema relativo alla lentezza con cui le operazioni del carrello GraphQL rispondono nei negozi che hanno molti segmenti di clienti e sconti delle regole di prezzo del carrello basati sui segmenti di clienti e non vengono aggiornati quando i prodotti qualificati vengono aggiunti o rimossi dal carrello.
 1. **ACP2E-3493**: è stato corretto il problema per cui le virgolette persistenti scadute non vengono cancellate durante l&#39;esecuzione del processo cron `persistent_clear_expired`.
-1. **ACP2E-5547**: è stato risolto il problema relativo a una regola del prezzo di catalogo che riduce il prezzo di un prodotto a zero quando l&#39;attributo di un prodotto è esplicitamente vuoto per la visualizzazione dello store.
+1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: è stato risolto il problema relativo a una regola del prezzo di catalogo che riduce il prezzo di un prodotto a zero quando l&#39;attributo di un prodotto è esplicitamente vuoto per la visualizzazione Store.
 1. **ACP2E-5550**: è stato risolto il problema che impediva alle varianti di prodotto configurabili di ricevere tutti gli sconti corrispondenti della regola del prezzo di catalogo quando le regole hanno priorità uguali.
 1. **ACP2E-5240**: è stato risolto il problema che impediva la cancellazione di alcune prenotazioni di magazzino in caso di errore durante l&#39;inserimento dell&#39;ordine.
-1. **AC-15054**: risolve il problema che consente di aggiungere al carrello e acquistare prodotti non assegnati al sito Web corrente.
+1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**: risolve il problema che consente di aggiungere al carrello e acquistare prodotti non assegnati al sito Web corrente.
 
 Utilizza il menu a sinistra per passare a una pagina patch specifica.
