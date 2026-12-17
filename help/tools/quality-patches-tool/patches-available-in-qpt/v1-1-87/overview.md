@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
+source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -71,11 +71,11 @@ QPT v1.1.87 include le seguenti patch:
 1. **ACP2E-5252**: è stato risolto il problema per cui il salvataggio di un prodotto per una visualizzazione archivio specifica come utente amministratore con autorizzazioni limitate può disabilitare il prodotto, anche se il suo stato è configurato nell&#39;ambito globale e non è stato modificato.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: è stato risolto il problema che rallenta l&#39;aggiunta di un prodotto al carrello per i clienti che utilizzano cataloghi condivisi, in particolare nei negozi con cataloghi di prodotti di grandi dimensioni o con molte assegnazioni di cataloghi condivisi.
 1. **ACP2E-5278**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per [!DNL Advanced Reporting].
+1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: è stato risolto il problema che poteva causare il mancato funzionamento degli aggiornamenti simultanei delle sottoscrizioni per la stessa tabella di database, con un errore di deadlock del database o &quot;trigger already exists&quot;.
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: è stato risolto il problema per cui la mutazione di GraphQL updateCustomerV2 richiede più tempo per rispondere all&#39;aumento del numero di indirizzi salvati di un cliente, anche quando l&#39;aggiornamento cambia solo un campo account.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: è stato risolto il problema relativo alla visualizzazione di un errore di deprecazione PHP 8.5 durante la creazione o la modifica di un&#39;aliquota fiscale.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: è stato risolto il problema relativo al ripristino degli attributi del cliente con valori predefiniti tramite un aggiornamento parziale dell&#39;account cliente tramite l&#39;API, anche quando tali attributi non sono inclusi nella richiesta.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: è stato corretto un problema a causa del quale i visitatori guest che corrispondono a un segmento di clienti causavano una frammentazione non necessaria della cache della pagina intera.
-1. **ACP2E-5375**: è stato risolto il problema che poteva causare il mancato funzionamento degli aggiornamenti simultanei delle sottoscrizioni per la stessa tabella di database con deadlock del database o errore *trigger già esistente*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: è stato risolto il problema che generava un errore durante la visualizzazione in anteprima di un modello e-mail con variabili.
 1. **ACP2E-5390**: sono stati risolti i problemi relativi alla gestione degli URL delle categorie, inclusi i percorsi URL obsoleti di visualizzazione archivio dopo le modifiche della chiave URL, gli aggiornamenti del percorso URL non corretti durante la reimpostazione delle chiavi URL su **[!UICONTROL Use Default Value]**, gli errori durante lo spostamento delle categorie negli archivi con un numero elevato di riscritture URL e i ricalcoli del percorso URL mancanti per le categorie spostate e le relative sottocategorie.
 1. **ACP2E-5326**: è stato risolto il problema per cui se si ripristina il valore predefinito della chiave URL di una categoria padre per una visualizzazione archivio, i percorsi degli URL della sottocategoria vengono ignorati, anche quando corrispondono ai valori utilizzati per tutte le visualizzazioni archivio, a meno che una sottocategoria non disponga di una propria sostituzione della chiave URL.
