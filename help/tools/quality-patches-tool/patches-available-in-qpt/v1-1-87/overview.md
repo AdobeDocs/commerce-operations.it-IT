@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
+source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -88,7 +88,7 @@ QPT v1.1.87 include le seguenti patch:
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: è stato risolto il problema che impediva il passaggio di un indicizzatore da **[!UICONTROL Update on Save]** a **[!UICONTROL Update by Schedule]** e causava l&#39;errore di mancanza di una tabella del log delle modifiche richiesta.
 1. **ACP2E-5522**: è stato risolto il problema che impediva alla mutazione GraphQL `updateCustomerV2` di salvare i valori degli attributi personalizzati del cliente per i clienti su siti Web non predefiniti quando l&#39;intestazione `X-Adobe-Company` è inclusa nella richiesta.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: è stato risolto il problema relativo alla lentezza con cui le operazioni del carrello GraphQL rispondono nei negozi che hanno molti segmenti di clienti e sconti delle regole di prezzo del carrello basati sui segmenti di clienti e non vengono aggiornati quando i prodotti qualificati vengono aggiunti o rimossi dal carrello.
-1. **ACP2E-3493**: è stato corretto il problema per cui le virgolette persistenti scadute non vengono cancellate durante l&#39;esecuzione del processo cron `persistent_clear_expired`.
+1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: è stato corretto il problema per cui le virgolette persistenti scadute non vengono cancellate durante l&#39;esecuzione del processo cron `persistent_clear_expired`.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: è stato risolto il problema relativo a una regola del prezzo di catalogo che riduce il prezzo di un prodotto a zero quando l&#39;attributo di un prodotto è esplicitamente vuoto per la visualizzazione Store.
 1. **ACP2E-5550**: è stato risolto il problema che impediva alle varianti di prodotto configurabili di ricevere tutti gli sconti corrispondenti della regola del prezzo di catalogo quando le regole hanno priorità uguali.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**: è stato risolto il problema che impediva la cancellazione di alcune prenotazioni di magazzino in caso di errore durante l&#39;inserimento dell&#39;ordine.
