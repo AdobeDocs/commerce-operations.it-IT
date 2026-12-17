@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87 include le seguenti patch:
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: è stato risolto il problema relativo al ripristino degli attributi del cliente con valori predefiniti tramite un aggiornamento parziale dell&#39;account cliente tramite l&#39;API, anche quando tali attributi non sono inclusi nella richiesta.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: è stato corretto un problema a causa del quale i visitatori guest che corrispondono a un segmento di clienti causavano una frammentazione non necessaria della cache della pagina intera.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: è stato risolto il problema che generava un errore durante la visualizzazione in anteprima di un modello e-mail con variabili.
-1. **ACP2E-5390**: sono stati risolti i problemi relativi alla gestione degli URL delle categorie, inclusi i percorsi URL obsoleti di visualizzazione archivio dopo le modifiche della chiave URL, gli aggiornamenti del percorso URL non corretti durante la reimpostazione delle chiavi URL su **[!UICONTROL Use Default Value]**, gli errori durante lo spostamento delle categorie negli archivi con un numero elevato di riscritture URL e i ricalcoli del percorso URL mancanti per le categorie spostate e le relative sottocategorie.
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: sono stati risolti i problemi relativi alla gestione degli URL delle categorie, inclusi i percorsi URL obsoleti di visualizzazione archivio dopo le modifiche della chiave URL, gli aggiornamenti del percorso URL non corretti durante la reimpostazione delle chiavi URL su **[!UICONTROL Use Default Value]**, gli errori durante lo spostamento delle categorie negli archivi con un numero elevato di riscritture URL e i ricalcoli del percorso URL mancanti per le categorie spostate e le relative sottocategorie.
 1. **ACP2E-5326**: è stato risolto il problema per cui se si ripristina il valore predefinito della chiave URL di una categoria padre per una visualizzazione archivio, i percorsi degli URL della sottocategoria vengono ignorati, anche quando corrispondono ai valori utilizzati per tutte le visualizzazioni archivio, a meno che una sottocategoria non disponga di una propria sostituzione della chiave URL.
 1. **ACP2E-5411**: è stato risolto il problema che causava la revoca imprevista dei token di accesso attivi di un utente della società quando salvava le informazioni sull&#39;account.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: è stato corretto il problema per cui i prezzi dei prodotti GraphQL vengono restituiti senza imposte quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** sono entrambi impostati su `Including Tax`.
