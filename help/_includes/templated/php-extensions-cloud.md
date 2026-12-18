@@ -3,7 +3,6 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
 # Estensioni PHP per Cloud
 
@@ -50,12 +49,12 @@ ht-degree: 0%
             </td>
             <td>
                 ctype<br>
-                curl<br>
+                ricciolo<br>
                 data<br>
                 dba<br>
                 dom<br>
                 fileinfo<br>
-                filtro<br>
+                filter<br>
                 ftp<br>
                 hash<br>
                 iconv<br>
@@ -71,7 +70,7 @@ ht-degree: 0%
                 readline<br>
                 sessione<br>
                 sqlite3<br>
-                tokenizer<br>
+                tokenizzatore<br>
                 xml<br>
                 xmlreader<br>
                 xmlwriter<br>
@@ -79,8 +78,8 @@ ht-degree: 0%
             <td>
                 geoip<br>
                 gmp<br>
-                igbinary<br>
-                imagick<br>
+                igbinario<br>
+                immaginare<br>
                 imap<br>
                 ldap<br>
                 mailparse<br>
@@ -92,7 +91,7 @@ ht-degree: 0%
                 propro<br>
                 pspell<br>
                 raphf<br>
-                recode<br>
+                ricodificare<br>
                 redis<br>
                 socket shmop<br>
                 sodio<br>
