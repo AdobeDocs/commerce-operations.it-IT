@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '11933'
+source-wordcount: '12053'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,18 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5498: richieste di indirizzi GraphQL rifiutate senza numero di telefono quando Mostra telefono è facoltativo](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390: problemi di gestione URL di categoria con modifiche alle chiavi URL e spostamento di categorie in archivi con numerose riscritture URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493: le virgolette persistenti scadute non vengono cancellate dal processo cron persistent_clear_expired](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252: lo stato del prodotto cambia in modo imprevisto quando l’utente amministratore con restrizioni salva le modifiche della vista archivio](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375: errore deadlock o &quot;trigger already exists&quot; del database sugli aggiornamenti simultanei delle sottoscrizioni](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240: prenotazioni di magazzino non cancellate dopo errore durante l&#39;inserimento dell&#39;ordine](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441: i prezzi dei prodotti GraphQL vengono restituiti senza imposte quando vengono visualizzati i prezzi di catalogo e spedizione Compresa l&#39;imposta](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532: operazioni del carrello GraphQL lente con molti segmenti di clienti e regole di prezzo del carrello basate sui segmenti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477: timeout di attesa blocco durante l’aggiornamento di un catalogo condiviso mentre le autorizzazioni della categoria vengono elaborate contemporaneamente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: la regola del prezzo di catalogo riduce il prezzo del prodotto a zero quando l&#39;attributo è vuoto per la vista Negozio](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167: l’indicizzatore della griglia del cliente attiva la reindicizzazione completa durante l’implementazione quando la configurazione non viene modificata](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054: I prodotti non assegnati al sito Web corrente possono essere aggiunti al carrello e acquistati](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367: frammentazione della cache a pagina intera per i visitatori guest che corrispondono a un segmento di clienti](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346: il tempo di risposta della mutazione UpdateCustomerV2 aumenta con il conteggio degli indirizzi del cliente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457: l&#39;estrazione non riesce e Manage Stock è disabilitato durante l&#39;elaborazione dell&#39;ordine concorrente](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)

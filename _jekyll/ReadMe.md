@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # Panoramica
@@ -86,7 +86,7 @@ L&#39;attività corrisponde a `Feedback` come valore Type completo e separato da
 
 Le righe corrispondenti, i duplicati, le intestazioni di progetto in testo normale, le frasi di origine, se presenti, e l&#39;ordine dei progetti e delle righe rimangono invariati. I progetti senza voci corrispondenti vengono omessi. Se nulla corrisponde, l’output contiene un messaggio generale di nessun feedback.
 
-L&#39;input deve esistere già. Eseguire `bundle exec rake whatsnew_consolidated` separatamente quando si desidera aggiornarlo. L’attività di feedback non recupera il contenuto remoto, non legge la configurazione del progetto e non rigenera il relativo input.
+L&#39;input deve esistere e utilizzare la codifica UTF-8. L&#39;attività lo legge esplicitamente come UTF-8, indipendentemente dalla codifica predefinita di Ruby. Eseguire `bundle exec rake whatsnew_consolidated` separatamente quando si desidera aggiornarlo. L’attività di feedback non recupera il contenuto remoto, non legge la configurazione del progetto e non rigenera il relativo input.
 
 L’input mancante o non valido non riesce l’attività senza sostituire un’inclusione filtrata esistente. Il file di input non viene mai modificato e l’output filtrato viene pubblicato atomicamente.
 

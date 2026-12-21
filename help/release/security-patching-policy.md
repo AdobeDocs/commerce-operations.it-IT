@@ -33,9 +33,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 714d4402be559dc59bb40662f1c014c6be2dea71
 workflow-type: tm+mt
-source-wordcount: '1173'
+source-wordcount: '1151'
 ht-degree: 0%
 ---
 # Criterio di applicazione patch di sicurezza
@@ -57,7 +57,7 @@ Adobe Commerce 2.4.6 continua a ricevere le versioni di `-pN` solo per la sicure
 
 ## Correzioni di sicurezza critiche isolate
 
-A partire da gennaio 2027, Adobe rilascerà [correzioni di sicurezza critiche isolate](versioning-policy.md#isolated-critical-security-fix) mensilmente per le righe della versione nel supporto standard o esteso quando una vulnerabilità ha un punteggio CVSS di 9,0 o superiore. L&#39;applicazione è facoltativa e la versione `-pN` corrispondente include ogni correzione. Non sostituiscono l&#39;aggiornamento alla versione più recente di `-pN`. Durante il periodo transitorio di sola sicurezza, Adobe Commerce 2.4.4 e 2.4.5 ricevono invece patch di sicurezza isolate, mentre la versione 2.4.6 riceve versioni `-pN` di sola sicurezza.
+A partire da gennaio 2027, Adobe rilascerà [correzioni di sicurezza critiche isolate](versioning-policy.md#isolated-critical-security-fix) mensilmente per le righe della versione nel supporto standard o esteso quando una vulnerabilità critica ha un punteggio CVSS elevato. L&#39;applicazione è facoltativa e la versione `-pN` corrispondente include ogni correzione. Non sostituiscono l&#39;aggiornamento alla versione più recente di `-pN`. Durante il periodo transitorio di sola protezione, Adobe Commerce 2.4.4 e 2.4.5 ricevono invece patch di sicurezza isolate.
 
 ## Patch di sicurezza isolate durante il periodo transitorio di sola sicurezza
 
@@ -113,7 +113,7 @@ No. A partire da gennaio 2027, le righe di rilascio nel supporto standard o este
 
 ### Quali sono le differenze tra le correzioni di sicurezza critiche isolate e le patch di sicurezza isolate?
 
-A partire da gennaio 2027, le correzioni di sicurezza critiche isolate forniranno correzioni opzionali con aggiornamento singolo per le righe della versione in supporto standard o esteso e verranno incluse nella versione `-pN` corrispondente. Verranno rilasciati solo per le vulnerabilità con un punteggio CVSS di 9.0 o superiore. In base a questa policy, le patch di sicurezza isolate sono solo per Adobe Commerce 2.4.4 e 2.4.5 durante i loro periodi transitori di sola sicurezza. Queste due righe della versione non ricevono nuove versioni di `-pN`. Durante il periodo transitorio, Adobe Commerce 2.4.6 riceve le versioni di `-pN` solo per la sicurezza.
+A partire da gennaio 2027, le correzioni di sicurezza critiche isolate forniranno correzioni opzionali con aggiornamento singolo per le righe della versione in supporto standard o esteso e verranno incluse nella versione `-pN` corrispondente. Verranno rilasciati solo per le vulnerabilità critiche con un punteggio CVSS elevato. In base a questa policy, le patch di sicurezza isolate sono solo per Adobe Commerce 2.4.4 e 2.4.5 durante i loro periodi transitori di sola sicurezza. Queste due righe della versione non ricevono nuove versioni di `-pN`.
 
 ### Ogni riga di rilascio precedente riceve patch di sicurezza isolate?
 
