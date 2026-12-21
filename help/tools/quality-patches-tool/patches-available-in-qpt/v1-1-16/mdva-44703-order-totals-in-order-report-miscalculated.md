@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-08-19
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '460'
+source-wordcount: '405'
 ht-degree: 0%
 ---
 # MDVA-44703: i totali degli ordini nel rapporto Ordini non vengono calcolati correttamente
@@ -36,9 +37,7 @@ La patch MDVA-44703 risolve il problema relativo al calcolo errato dei totali de
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.3 - 2.4.4
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
