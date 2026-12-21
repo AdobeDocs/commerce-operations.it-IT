@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # ACSD-63793: i processi di importazione interferiscono tra loro in diverse schede del browser
@@ -38,9 +39,7 @@ La patch ACSD-63793 risolve il problema relativo alle interferenze tra i process
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -49,9 +48,9 @@ L’importazione di dati tramite l’interfaccia di amministrazione interferisce
 <u>Passaggi da riprodurre</u>:
 
 1. Vai a **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]**.
-1. Imposta **[!UICONTROL Entity Type]** su *[!UICONTROL Customers and Addresses] (file singolo)*.
+1. Imposta **[!UICONTROL Entity Type]** su *[!UICONTROL Customers and Addresses](file singolo)*.
 1. Imposta **[!UICONTROL Import Behavior]** su *[!UICONTROL Add/Update]*.
-1. Seleziona un file valido da importare.
+1. Select: file valido da importare.
 1. Fare clic sul pulsante **[!UICONTROL Check Data]**.
 1. Tieni aperta questa scheda.
 1. Apri una nuova scheda e ripeti i passaggi con un file contenente dati non validi (ad esempio, due e-mail identiche per clienti diversi).
@@ -71,7 +70,7 @@ Il processo di importazione viene completato e il file del report è disponibile
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 
