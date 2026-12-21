@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '757'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -84,7 +84,7 @@ QPT v1.1.87 include le seguenti patch:
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: è stato risolto il problema che poteva causare un timeout di attesa del blocco durante l&#39;elaborazione simultanea delle autorizzazioni della categoria durante l&#39;aggiornamento di un catalogo condiviso.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: è stato risolto il problema che impediva ai clienti di completare l&#39;estrazione dei prodotti quando **[!UICONTROL Manage Stock]** è disabilitato durante l&#39;elaborazione di ordini simultanei.
 1. **ACP2E-5496**: è stato risolto il problema che causava la visualizzazione della tariffa di spedizione originale anziché dell&#39;importo di spedizione di $0,00 negoziato nel riepilogo dell&#39;ordine per un preventivo negoziabile.
-1. **ACP2E-5498**: è stato risolto il problema che causava il rifiuto delle richieste di GraphQL di impostare gli indirizzi di fatturazione o spedizione in un carrello quando il numero di telefono veniva omesso, anche quando **[!UICONTROL Show Telephone]** era impostato su `Optional`.
+1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: è stato risolto il problema che causava il rifiuto delle richieste di GraphQL di impostare gli indirizzi di fatturazione o spedizione in un carrello quando il numero di telefono veniva omesso, anche se **[!UICONTROL Show Telephone]** era impostato su *Facoltativo*.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: è stato risolto il problema che impediva il passaggio di un indicizzatore da **[!UICONTROL Update on Save]** a **[!UICONTROL Update by Schedule]** e causava l&#39;errore di mancanza di una tabella del log delle modifiche richiesta.
 1. **ACP2E-5522**: è stato risolto il problema che impediva alla mutazione GraphQL `updateCustomerV2` di salvare i valori degli attributi personalizzati del cliente per i clienti su siti Web non predefiniti quando l&#39;intestazione `X-Adobe-Company` è inclusa nella richiesta.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: è stato risolto il problema relativo alla lentezza con cui le operazioni del carrello GraphQL rispondono nei negozi che hanno molti segmenti di clienti e sconti delle regole di prezzo del carrello basati sui segmenti di clienti e non vengono aggiornati quando i prodotti qualificati vengono aggiunti o rimossi dal carrello.
