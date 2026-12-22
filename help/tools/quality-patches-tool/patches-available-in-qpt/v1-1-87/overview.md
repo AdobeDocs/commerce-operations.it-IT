@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87 include le seguenti patch:
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: è stato risolto il problema che generava un errore durante la visualizzazione in anteprima di un modello e-mail con variabili.
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: sono stati risolti i problemi relativi alla gestione degli URL delle categorie, inclusi i percorsi URL obsoleti di visualizzazione archivio dopo le modifiche della chiave URL, gli aggiornamenti del percorso URL non corretti durante la reimpostazione delle chiavi URL su **[!UICONTROL Use Default Value]**, gli errori durante lo spostamento delle categorie negli archivi con un numero elevato di riscritture URL e i ricalcoli del percorso URL mancanti per le categorie spostate e le relative sottocategorie.
 1. **ACP2E-5326**: è stato risolto il problema per cui se si ripristina il valore predefinito della chiave URL di una categoria padre per una visualizzazione archivio, i percorsi degli URL della sottocategoria vengono ignorati, anche quando corrispondono ai valori utilizzati per tutte le visualizzazioni archivio, a meno che una sottocategoria non disponga di una propria sostituzione della chiave URL.
-1. **ACP2E-5411**: è stato risolto il problema che causava la revoca imprevista dei token di accesso attivi di un utente della società quando salvava le informazioni sull&#39;account.
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**: è stato risolto il problema che causava la revoca imprevista dei token di accesso attivi del cliente su un sito Web B2B quando le informazioni relative all&#39;account di un cliente non assegnato a un&#39;azienda venivano salvate.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: è stato corretto il problema per cui i prezzi dei prodotti GraphQL vengono restituiti senza imposte quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** sono entrambi impostati su `Including Tax`.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: è stato risolto il problema che poteva causare un timeout di attesa del blocco durante l&#39;elaborazione simultanea delle autorizzazioni della categoria durante l&#39;aggiornamento di un catalogo condiviso.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: è stato risolto il problema che impediva ai clienti di completare l&#39;estrazione dei prodotti quando **[!UICONTROL Manage Stock]** è disabilitato durante l&#39;elaborazione di ordini simultanei.
