@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
+source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
 workflow-type: tm+mt
-source-wordcount: '756'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -67,10 +67,10 @@ Questa sottosezione fornisce una descrizione dettagliata dei problemi risolti da
 QPT v1.1.87 include le seguenti patch:
 
 1. **AC-17867**: è stato risolto il problema che causava l&#39;interruzione del funzionamento delle configurazioni legacy di [!DNL Redis], [!DNL Valkey], file e cache L1/L2 dopo l&#39;aggiornamento ad Adobe Commerce 2.4.9.
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per il reporting avanzato.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: è stato risolto il problema che causava l&#39;annullamento della validità dell&#39;indicizzatore [!DNL Customer Grid] durante la distribuzione anche se la configurazione non era cambiata, causando un&#39;inutile reindicizzazione completa.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: è stato risolto il problema per cui il salvataggio di un prodotto per una visualizzazione archivio specifica come utente amministratore con autorizzazioni limitate può disabilitare il prodotto, anche se il suo stato è configurato nell&#39;ambito **[!UICONTROL Global]** e non è stato modificato.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: è stato risolto il problema che rallenta l&#39;aggiunta di un prodotto al carrello per i clienti che utilizzano cataloghi condivisi, in particolare nei negozi con cataloghi di prodotti di grandi dimensioni o con molte assegnazioni di cataloghi condivisi.
-1. **ACP2E-5278**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per [!DNL Advanced Reporting].
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: è stato risolto il problema che poteva causare il mancato funzionamento degli aggiornamenti simultanei delle sottoscrizioni per la stessa tabella di database, con un errore di deadlock del database o &quot;trigger already exists&quot;.
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: è stato risolto il problema per cui la mutazione di GraphQL updateCustomerV2 richiede più tempo per rispondere all&#39;aumento del numero di indirizzi salvati di un cliente, anche quando l&#39;aggiornamento cambia solo un campo account.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: è stato risolto il problema relativo alla visualizzazione di un errore di deprecazione PHP 8.5 durante la creazione o la modifica di un&#39;aliquota fiscale.
