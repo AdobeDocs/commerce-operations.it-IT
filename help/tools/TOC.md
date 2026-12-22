@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '12067'
+source-wordcount: '12091'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5411: token di accesso del cliente revocati al salvataggio delle informazioni sull’account quando la società è abilitata](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+      - [ACP2E-5278: impossibile esportare set di dati di grandi dimensioni da Advanced Reporting](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
       - [ACP2E-5496: il pagamento mostra la tariffa di spedizione originale invece di $0,00 negoziati per il preventivo negoziabile](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498: richieste di indirizzi GraphQL rifiutate senza numero di telefono quando Mostra telefono è facoltativo](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390: problemi di gestione URL di categoria con modifiche alle chiavi URL e spostamento di categorie in archivi con numerose riscritture URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
