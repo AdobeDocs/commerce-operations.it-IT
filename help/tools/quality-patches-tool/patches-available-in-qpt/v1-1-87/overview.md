@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ Questa sottosezione fornisce una descrizione dettagliata dei problemi risolti da
 
 QPT v1.1.87 include le seguenti patch:
 
-1. **AC-17867**: è stato risolto il problema che causava l&#39;interruzione del funzionamento delle configurazioni legacy di [!DNL Redis], [!DNL Valkey], file e cache L1/L2 dopo l&#39;aggiornamento ad Adobe Commerce 2.4.9.
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**: è stato risolto il problema che causava l&#39;interruzione del funzionamento delle configurazioni legacy di [!DNL Redis], [!DNL Valkey], file e cache L1/L2 dopo l&#39;aggiornamento ad Adobe Commerce 2.4.9.
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**: è stato risolto il problema che impediva l&#39;esportazione di set di dati di grandi dimensioni per il reporting avanzato.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: è stato risolto il problema che causava l&#39;annullamento della validità dell&#39;indicizzatore [!DNL Customer Grid] durante la distribuzione anche se la configurazione non era cambiata, causando un&#39;inutile reindicizzazione completa.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: è stato risolto il problema per cui il salvataggio di un prodotto per una visualizzazione archivio specifica come utente amministratore con autorizzazioni limitate può disabilitare il prodotto, anche se il suo stato è configurato nell&#39;ambito **[!UICONTROL Global]** e non è stato modificato.
