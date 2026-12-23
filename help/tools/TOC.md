@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
 workflow-type: tm+mt
-source-wordcount: '12091'
+source-wordcount: '12113'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5326: i percorsi URL della sottocategoria rimangono sovrascritti dopo aver reimpostato la categoria padre [!UICONTROL URL Key] su [!UICONTROL Use Default Value]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+      - [AC-17867: Compatibilità della cache legacy con la cache L2 di Symfony](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
       - [ACP2E-5411: token di accesso del cliente revocati al salvataggio delle informazioni sull’account quando la società è abilitata](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
       - [ACP2E-5278: impossibile esportare set di dati di grandi dimensioni da Advanced Reporting](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
       - [ACP2E-5496: il pagamento mostra la tariffa di spedizione originale invece di $0,00 negoziati per il preventivo negoziabile](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
