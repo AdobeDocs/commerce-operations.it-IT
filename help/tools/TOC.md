@@ -4,9 +4,9 @@ user-guide-description: Scopri i diversi strumenti che puoi utilizzare con Adobe
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '12113'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050: la visualizzazione o il salvataggio di RMA in Admin non mostra il numero di RMA nel rapporto Action Logs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Panoramica: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522: aggiornamento GraphQLLa mutazione CustomerV2 non salva gli attributi personalizzati su siti web non predefiniti con intestazione X-Adobe-Company](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+      - [ACP2E-5550: le varianti di prodotto configurabili non prevedono gli sconti delle regole di prezzo del catalogo corrispondenti quando le regole hanno priorità uguali](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
       - [ACP2E-5326: i percorsi URL della sottocategoria rimangono sovrascritti dopo aver reimpostato la categoria padre [!UICONTROL URL Key] su [!UICONTROL Use Default Value]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
       - [AC-17867: Compatibilità della cache legacy con la cache L2 di Symfony](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
       - [ACP2E-5411: token di accesso del cliente revocati al salvataggio delle informazioni sull’account quando la società è abilitata](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
