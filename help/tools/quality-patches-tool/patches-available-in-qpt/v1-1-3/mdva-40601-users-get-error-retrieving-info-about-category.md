@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-40601: impossibile recuperare i dati sulla categoria modificata dall''aggiornamento pianificato tramite GraphQL'
-description: La patch di qualità di MDVA-40601 Adobe Commerce risolve il problema relativo all'errore restituito dagli utenti quando ottengono informazioni sulla categoria modificata tramite l'aggiornamento pianificato tramite GraphQL. Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/it/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.3. L'ID della patch è MDVA-40601. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
+description: La patch di qualità di MDVA-40601 Adobe Commerce risolve il problema relativo all'errore restituito dagli utenti quando ottengono informazioni sulla categoria modificata tramite l'aggiornamento pianificato tramite GraphQL. Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.3. L'ID della patch è MDVA-40601. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
 feature: Categories, GraphQL
 role: Admin
 exl-id: c50e9f77-66eb-4c4c-b0b5-b77db84a4a0b
@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '414'
 ht-degree: 0%
 ---
 # MDVA-40601: impossibile recuperare i dati sulla categoria modificata dall&#39;aggiornamento pianificato tramite GraphQL
@@ -43,9 +44,7 @@ Adobe Commerce (tutti i metodi di implementazione) 2.3.3 e 2.4.2
 
 Adobe Commerce (tutti i metodi di implementazione) 2.3.1 - 2.4.2-p2
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -67,14 +66,14 @@ Gli utenti ricevono un errore durante il tentativo di recuperare informazioni su
 
    <pre>
     <code class="language-graphql">
-    query &lbrace;
-     category(id: 49) &lbrace;
+    query {
+     category(id: 49) {
       name
-      children &lbrace;
+      children {
         name
-       &rbrace;
-     &rbrace;
-   &rbrace;
+       }
+     }
+   }
    </code>
    </pre>
 
@@ -82,18 +81,18 @@ Gli utenti ricevono un errore durante il tentativo di recuperare informazioni su
 
    <pre>
     <code class="language-graphql">
-    &lbrace;
-      "data": &lbrace;
-        "category": &lbrace;
+    {
+      "data": {
+        "category": {
           "name": "Some category",
-          "children": &lbrack;
-            &lbrace;
+          "children": [
+            {
               "name": "Some child category"
-            &rbrace;
-          &rbrack;
-        &rbrace;
-      &rbrace;
-    &rbrace;
+            }
+          ]
+        }
+      }
+    }
     </code>
     </pre>
 
@@ -111,29 +110,29 @@ Viene visualizzato il seguente errore:
 
 <pre>
 <code class="language-graphql">
-&lbrace;
-  "errors": &lbrack;
-    &lbrace;
+{
+  "errors": [
+    {
       "debugMessage": "uasort() expects parameter 1 to be array, string given",
       "message": "Internal server error",
-      "extensions": &lbrace;
+      "extensions": {
         "category": "internal"
-      &rbrace;,
-      "locations": &lbrack;
-        &lbrace;
+      },
+      "locations": [
+        {
           "line": 2,
           "column": 3
-        &rbrace;
-      &rbrack;,
-      "path": &lbrack;
+        }
+      ],
+      "path": [
         "category"
-      &rbrack;
-    &rbrace;
-  &rbrack;,
-  "data": &lbrace;
+      ]
+    }
+  ],
+  "data": {
     "category": null
-  &rbrace;
-&rbrace;
+  }
+}
 </code>
 </pre>
 
@@ -142,7 +141,7 @@ Viene visualizzato il seguente errore:
 Per applicare singole patch, utilizzare i collegamenti seguenti a seconda del tipo di distribuzione:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 
@@ -151,4 +150,4 @@ Per ulteriori informazioni sulle patch di qualità per Adobe Commerce, consulta:
 * [È stato rilasciato lo strumento di gestione delle patch di qualità: un nuovo strumento per la gestione automatica delle patch di qualità](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) nella Knowledge Base di supporto.
 * [Verifica se la patch è disponibile per il problema di Adobe Commerce utilizzando lo strumento Patch di qualità](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) nella guida di [!DNL Quality Patches Tool].
 
-Per informazioni sulle altre patch disponibili in QPT, consulta la sezione [Patch disponibili in QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it).
+Per informazioni sulle altre patch disponibili in QPT, consulta la sezione [Patch disponibili in QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).

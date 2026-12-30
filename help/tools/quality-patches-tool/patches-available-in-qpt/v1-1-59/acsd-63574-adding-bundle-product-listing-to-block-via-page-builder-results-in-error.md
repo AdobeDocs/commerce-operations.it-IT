@@ -1,17 +1,16 @@
 ---
 title: 'ACSD-63574: l''aggiunta dell''inserzione [!UICONTROL Bundle Product] al blocco tramite [!DNL Page Builder] genera un errore'
-description: Applica la patch ACSD-63574 per risolvere il problema di Adobe Commerce, dove l’aggiunta di **[!UICONTROL Bundle Product]** con le opzioni "Checkbox" o "Multi Select" a un blocco tramite [!DNL Page Builder] genera un errore.
+description: Applica la patch ACSD-63574 per risolvere il problema di Adobe Commerce per cui l’aggiunta di **[!UICONTROL Bundle Product]** con opzioni "Checkbox" o "Multi Select" a un blocco tramite [!DNL Page Builder] genera un errore.
 feature: Page Builder, Page Content
 role: Admin, Developer
 exl-id: bb56c0c2-e094-4173-8260-da154df79748
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '352'
 ht-degree: 0%
-
 ---
-
 # ACSD-63574: l&#39;aggiunta dell&#39;inserzione [!UICONTROL Bundle Product] al blocco tramite [!DNL Page Builder] genera un errore
 
 La patch ACSD-63574 risolve il problema che causava un errore quando si aggiungeva **[!UICONTROL Bundle Product]** con opzioni `Checkbox` o `Multi Select` a un blocco tramite [!DNL Page Builder]. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.59. L’ID della patch è ACSD-63574. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
@@ -26,9 +25,7 @@ Adobe Commerce (tutti i metodi di implementazione) 2.4.4-p10
 
 Adobe Commerce (tutti i metodi di implementazione) 2.4.4 - 2.4.4-p11
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -49,7 +46,7 @@ report.CRITICAL: PDOException: SQLSTATE[42S02]: Base table or view not found: 11
 
 1. Creare un **[!UICONTROL Bundle Product]** con un tipo di opzione bundle `Checkbox` o `Multi Select` e assegnare il prodotto a una categoria.
 1. Vai a **[!UICONTROL Content]** > **[!UICONTROL Blocks]** > **[!UICONTROL Edit Content with Page Builder]**.
-1. Selezionare la categoria a cui è assegnato il prodotto creato e provare a **[!UICONTROL Save]**.
+1. Select la categoria a cui è assegnato il prodotto creato e provare a **[!UICONTROL Save]**.
 
 <u>Risultati previsti</u>:
 
@@ -65,7 +62,7 @@ Impossibile aggiungere un prodotto tramite [!DNL Page Builder] quando il tipo di
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 
 ## Lettura correlata

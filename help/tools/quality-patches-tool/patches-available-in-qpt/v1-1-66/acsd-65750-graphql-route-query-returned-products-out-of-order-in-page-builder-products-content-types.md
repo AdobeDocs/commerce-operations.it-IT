@@ -1,17 +1,16 @@
 ---
-title: 'ACSD-65750: [!DNL GraphQL]  La query "route" restituisce prodotti fuori ordine nel tipo di contenuto  [!DNL Page Builder] Prodotti'
-description: Applica la patch ACSD-65750 per risolvere il problema di Adobe Commerce, in cui la query "route" di GraphQL restituisce prodotti non ordinati nel tipo di contenuto  [!DNL Page Builder] Prodotti.
+title: 'ACSD-65750: la query "route" [!DNL GraphQL] restituisce prodotti fuori ordine nel tipo di contenuto [!DNL Page Builder] prodotti'
+description: Applicare la patch ACSD-65750 per risolvere il problema di Adobe Commerce, in cui la query "route" di GraphQL restituisce prodotti non ordinati nel tipo di contenuto [!DNL Page Builder] Products.
 feature: GraphQL, Page Builder, Products
 role: Admin, Developer
 type: Troubleshooting
 exl-id: 3aee28e1-1293-42d0-a62c-5021e8f75518
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '357'
 ht-degree: 0%
-
 ---
-
 # ACSD-65750: la query &quot;route&quot; [!DNL GraphQL] restituisce prodotti fuori ordine nel tipo di contenuto [!DNL Page Builder] prodotti
 
 La patch ACSD-65750 risolve il problema per cui la query &quot;route&quot; di [!DNL GraphQL] restituisce prodotti non ordinati nel tipo di contenuto [!DNL Page Builder] Products. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66. L’ID della patch è ACSD-65750. Questo problema è pianificato per la risoluzione in Adobe Commerce 2.4.9.
@@ -26,9 +25,7 @@ La patch ACSD-65750 risolve il problema per cui la query &quot;route&quot; di [!
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.7-p1 - 2.4.8
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -45,7 +42,7 @@ La query &quot;route&quot; di [!DNL GraphQL] non restituisce i prodotti nel tipo
 1. Trascinare un elemento **[!UICONTROL Row]** nell&#39;area del contenuto, quindi trascinare un elemento **[!UICONTROL Products]** nella riga.
 1. Configura l’elemento Products come segue:
    * **[!UICONTROL Select Products By]**: *Categoria*
-   * **[!UICONTROL Category]**: *Seleziona la categoria appena creata*
+   * **[!UICONTROL Category]**: *Select la categoria appena creata*
    * **[!UICONTROL Sort By]**: *Posizione*
 1. Passare alla scheda **[!UICONTROL Search Engine Optimization]** e impostare **[!UICONTROL URL Key]** su *test-widget*.
 1. Salva la pagina.
@@ -88,7 +85,7 @@ Il sistema restituisce i prodotti in un ordine che non corrisponde alla loro pos
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 

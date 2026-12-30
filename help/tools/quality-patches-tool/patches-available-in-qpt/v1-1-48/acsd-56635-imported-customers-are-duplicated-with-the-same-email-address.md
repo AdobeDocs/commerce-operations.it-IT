@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '464'
+source-wordcount: '405'
 ht-degree: 0%
 ---
 # ACSD-56635: i clienti importati vengono duplicati con lo stesso indirizzo e-mail quando la condivisione account è impostata su [!DNL Global]
@@ -40,9 +41,7 @@ La patch ACSD-56635 risolve il problema relativo alla duplicazione del cliente i
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -59,7 +58,7 @@ I clienti importati vengono duplicati con lo stesso indirizzo e-mail quando la c
 
 1. Crea un nuovo cliente nel *sito Web principale* dall&#39;amministratore con indirizzo e-mail utilizzato come <adb@yormail.com>.
 1. In **[!UICONTROL Admin]**, passa a **[!UICONTROL System]** > **[!UICONTROL Import]**.
-1. Seleziona **[!UICONTROL Customer Entity Type]** come *[!UICONTROL Customers Main File]*.
+1. Select **[!UICONTROL Customer Entity Type]** come *[!UICONTROL Customers Main File]*.
 1. Utilizzare lo stesso indirizzo di posta elettronica di <adb@yormail.com> in un sito Web diverso, ad esempio ws1. Consulta il file CSV di esempio customer.csv fornito di seguito.
 1. Completare l&#39;importazione per visualizzare il nuovo utente creato nel sito Web *ws1* con lo stesso indirizzo di posta elettronica.
 
@@ -83,7 +82,7 @@ I clienti duplicati vengono creati con lo stesso indirizzo e-mail quando si util
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 
@@ -93,4 +92,4 @@ Per ulteriori informazioni su [!DNL Quality Patches Tool], vedere:
 * [Verifica se la patch è disponibile per il problema di Adobe Commerce utilizzando  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) nella guida di [!UICONTROL Quality Patches Tool].
 
 
-Per informazioni sulle altre patch disponibili in QPT, fare riferimento a [[!DNL Quality Patches Tool]: Cercare le patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it) nella guida di [!DNL Quality Patches Tool].
+Per informazioni sulle altre patch disponibili in QPT, fare riferimento a [[!DNL Quality Patches Tool]: Cercare le patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) nella guida di [!DNL Quality Patches Tool].

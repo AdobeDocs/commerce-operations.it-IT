@@ -5,9 +5,10 @@ feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '339'
 ht-degree: 0%
 ---
 # ACSD-64111: corregge l&#39;errore *InvalidArgumentException: La classe non esiste* durante l&#39;impostazione delle condizioni nidificate per un componente prodotto in [!DNL Page Builder]
@@ -23,9 +24,7 @@ La patch ACSD-64111 risolve il problema in cui *InvalidArgumentException: la cla
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -39,7 +38,7 @@ Errore *InvalidArgumentException: la classe non esiste in /app/&lt;ID progetto\>
 1. Espandere la sezione **[!UICONTROL Content]** e fare clic su **[!UICONTROL Edit with Page Builder]**.
 1. Aggiungere una nuova riga e quindi il widget **[!UICONTROL Products]**.
 1. Configurare il widget **[!UICONTROL Products]**.
-1. Selezionare **[!UICONTROL Condition]** in **[!UICONTROL Select Products By]**.
+1. Select **[!UICONTROL Condition]** in **[!UICONTROL Select Products By]**.
 1. Aggiungi una nuova condizione e seleziona **[!UICONTROL Conditions Combination]** dal menu a discesa.
 
 <u>Risultati previsti</u>:
@@ -57,7 +56,7 @@ Nei registri viene registrata la seguente eccezione:
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 
 ## Lettura correlata
