@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '329'
 ht-degree: 0%
 ---
 # ACSD-63326: risolvere il problema di reindirizzamento dell’amministratore dopo aver effettuato un ordine dal backend
@@ -43,9 +44,7 @@ Adobe Commerce (tutti i metodi di implementazione) 2.4.7-p2
 
 Adobe Commerce (tutti i metodi di implementazione) 2.4.2 - 2.4.7-p3
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -54,9 +53,9 @@ Gli amministratori vengono reindirizzati a una pagina con un layout non funziona
 <u>Passaggi da riprodurre</u>:
 
 1. Passare alla sezione **[!UICONTROL Customers]** nel pannello di amministrazione.
-1. Selezionare un cliente e fare clic su **[!UICONTROL Edit]**.
+1. Select qualsiasi cliente e fare clic su **[!UICONTROL Edit]**.
 1. Nella pagina dei dettagli del cliente, fare clic su **[!UICONTROL Create Order]** dal menu principale.
-1. Selezionare l&#39;archivio [!UICONTROL FR French] e aggiungere qualsiasi prodotto disponibile all&#39;ordine.
+1. Select l&#39;archivio [!UICONTROL FR French] e aggiungere qualsiasi prodotto disponibile all&#39;ordine.
 1. Compila i dettagli richiesti al momento del pagamento e fai clic su **[!UICONTROL Get shipping methods and rates]**.
 1. Fai clic su **[Invia ordine]** per inoltrare l&#39;ordine.
 
@@ -73,7 +72,7 @@ L’amministratore viene reindirizzato a una pagina con un layout non funzionant
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 
 ## Lettura correlata

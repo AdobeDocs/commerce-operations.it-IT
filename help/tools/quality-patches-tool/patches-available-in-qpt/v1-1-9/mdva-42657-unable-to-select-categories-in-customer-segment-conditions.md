@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '457'
 ht-degree: 0%
 ---
 # MDVA-42657: impossibile selezionare le categorie nelle condizioni del segmento cliente
@@ -47,9 +48,7 @@ La patch MDVA-42657 risolve il problema che impediva all&#39;utente amministrato
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.1 - 2.4.3-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -61,7 +60,7 @@ L’utente amministratore non è in grado di selezionare le categorie nelle cond
 1. Crea un nuovo segmento.
 1. Vai al segmento appena creato e fai clic su **Condizioni** nella navigazione a sinistra.
 1. Fare clic sul segno più verde.
-1. Seleziona Cronologia prodotto in Prodotti.
+1. Cronologia dei prodotti Select in Prodotti.
 1. Cambia &quot;visualizzato&quot; in &quot;ordinato&quot;.
 1. Modificare &quot;ALL&quot; in &quot;ANY&quot;.
 1. Fai clic sul segno più verde nidificato e seleziona Categoria.

@@ -32,9 +32,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '408'
+source-wordcount: '349'
 ht-degree: 0%
 ---
 # ACSD-48234: il risultato della ricerca nel catalogo indica che il conteggio degli elementi di categoria **[!UICONTROL Display Out of Stock Products]** è abilitato non corretto
@@ -50,9 +51,7 @@ La patch di ACSD-48234 risolve il problema relativo alla visualizzazione di un n
 **Compatibile con le versioni di Adobe Commerce:**
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.5 - 2.4.5-p4
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -69,7 +68,7 @@ Il risultato della ricerca nel catalogo mostra un conteggio degli elementi di ca
    1. Nome: prod1, Colore: arancione, Categorie: cat1.
    1. Nome: prod2, Colore: verde, Categorie: cat1.
 1. Apri la categoria cat1 nella vetrina.
-1. Selezionare il colore arancione nella navigazione a livelli.
+1. Select il colore arancione nella navigazione a livelli.
 
 <u>Risultati previsti</u>:
 

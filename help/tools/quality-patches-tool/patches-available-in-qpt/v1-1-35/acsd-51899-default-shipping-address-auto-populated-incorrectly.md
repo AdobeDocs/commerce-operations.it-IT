@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '382'
 ht-degree: 0%
 ---
 # ACSD-51899: l&#39;indirizzo di spedizione predefinito non viene compilato correttamente automaticamente
@@ -36,9 +37,7 @@ La patch ACSD-51899 risolve il problema relativo alla compilazione automatica de
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.0 - 2.4.6-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -52,7 +51,7 @@ L&#39;indirizzo di spedizione predefinito è compilato automaticamente con un in
 1. Aggiungi un prodotto al carrello.
 1. Fai clic su **Procedi all&#39;estrazione** dal mini-carrello.
 1. Immetti l&#39;indirizzo e-mail di prova e seleziona **Scegli nello store**.
-1. Fare clic sul pulsante **Seleziona archivio** e selezionare un percorso di archivio da cui scegliere.
+1. Fai clic sul pulsante **Select Store** e seleziona il percorso dell&#39;archivio da cui effettuare la scelta.
 1. Fai clic sul pulsante **avanti**.
 1. Passare alla **home page** facendo clic sul logo dello store.
 1. Apri il **mini carrello**.

@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '386'
 ht-degree: 0%
 ---
 # MDVA-43167: l&#39;azione di massa Admin Order Grid non è applicabile a più pagine
@@ -41,9 +42,7 @@ La patch MDVA-43167 risolve il problema per cui l&#39;azione di massa Admin orde
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.2 - 2.4.4
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -54,8 +53,8 @@ L’azione di massa della griglia dell’ordine amministratore non si applica a 
 1. Acquista un prodotto tre volte per creare tre ordini.
 1. Passare a **Griglia ordini di vendita**.
 1. Modifica l’impaginazione impostando il valore personalizzato 2.
-1. Seleziona tutto.
-1. Selezionare **Azione di massa blocco**.
+1. Select tutto.
+1. Select **Blocca azione di massa**.
 
 <u>Risultati previsti</u>:
 

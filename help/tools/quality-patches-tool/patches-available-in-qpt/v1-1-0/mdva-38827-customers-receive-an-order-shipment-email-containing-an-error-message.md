@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '513'
 ht-degree: 0%
 ---
 # MDVA-38827: i clienti ricevono un errore di spedizione ordine tramite e-mail
@@ -42,9 +43,7 @@ Adobe Commerce sull’infrastruttura cloud 2.4.2-p1
 
 Adobe Commerce (tutti i metodi di implementazione) 2.3.3-p1 - 2.4.2-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -53,12 +52,12 @@ Quando è selezionata l&#39;opzione Notifica ai clienti tramite posta elettronic
 <u>Passaggi da riprodurre</u>:
 
 1. Vai a **Marketing** > **Comunicazioni** > **Modelli e-mail** e seleziona **Aggiungi nuovo modello**.
-   * Seleziona **Vendite Magento** > **Nuova Spedizione**.
+   * Select **Vendite Magento** > **Nuova Spedizione**.
    * Fai clic su **Carica modello**.
    * Aggiungi un nome modello (ad esempio, Modello di spedizione principale) e fai clic su **Salva**.
 1. Vai a **Store** > Impostazioni > **Configurazione** > **Vendite** > **E-mail vendite**:
    * Abilita **Commenti spedizione**.
-   * Selezionare **Modello di spedizione principale** (fare riferimento alla parte &quot;Aggiungere un nome di modello&quot; del passaggio 1) in Modello e-mail commento spedizione e Modello e-mail commento spedizione per l&#39;ospite.
+   * Select **Modello di spedizione principale** (fare riferimento alla parte &quot;Aggiungere un nome di modello&quot; del passaggio 1) in Modello e-mail commento spedizione e Modello e-mail commento spedizione per l&#39;ospite.
 1. Effettua un ordine. Vai al pannello di amministrazione > **Vendite** > **Ordine**, fai clic su **Visualizza** e spedisci l&#39;ordine.
 1. Lo stato dell’ordine passerà da In sospeso a In elaborazione.
 1. Fai clic su **Spedizioni** nel menu della barra laterale a sinistra, quindi fai clic su **Visualizza** per visualizzare l&#39;ordine.

@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '503'
+source-wordcount: '448'
 ht-degree: 0%
 ---
 # MDVA-39713: l&#39;utente può modificare l&#39;ora di inizio dell&#39;aggiornamento pianificato attivo
@@ -36,9 +37,7 @@ La patch MDVA-39713 risolve il problema che consente all&#39;utente di modificar
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.0 - 2.3.6
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -47,7 +46,7 @@ L’utente può modificare l’ora di inizio di un aggiornamento pianificato att
 <u>Passaggi da riprodurre</u>:
 
 1. Creare nuove pagine CMS.
-1. Seleziona **Pianifica nuovo aggiornamento** e imposta la **Data inizio** su +1 minuto corrente.
+1. Select **Pianifica nuovo aggiornamento** e imposta la **Data inizio** su +1 minuto corrente.
 1. Attivare Aggiornamento pianificato eseguendo il comando `bin/magento cron:run --group=staging` nell&#39;ambiente locale. Attendi alcuni minuti e controlla se la pianificazione è attiva.
 1. Quando la pianificazione è attiva, aggiorna la pagina.
 1. Fare clic su **Visualizza/Modifica** nella sezione Modifiche pianificate.

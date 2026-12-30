@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '388'
 ht-degree: 0%
 ---
 # ACSD-50621: i prezzi di livello per i diversi siti web nel catalogo condiviso non sono visibili
@@ -38,9 +39,7 @@ La patch ACSD-50621 risolve il problema che non è possibile visualizzare i prez
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -56,7 +55,7 @@ I prezzi di livello per i diversi siti web nel catalogo condiviso non sono visib
 1. Nel passaggio 1: selezionare i prodotti per il catalogo. Aggiungi il prodotto semplice creato.
 1. Nel passaggio 2: impostare i prezzi personalizzati e fare clic su **[!UICONTROL Configure]**.
 1. Impostare prezzi di livello diversi per siti Web diversi.
-1. Selezionare **[!UICONTROL Done]**, fare clic su **[!UICONTROL Generate Catalog]** e quindi su **[!UICONTROL Save]**.
+1. Select **[!UICONTROL Done]**, fare clic su **[!UICONTROL Generate Catalog]** e quindi su **[!UICONTROL Save]**.
 1. Esegui cron.
 1. Passa a **[!UICONTROL Set Pricing and Structure]** > **[!UICONTROL Configure]** > **[!UICONTROL Next]** > **[!UICONTROL Configure]** e verifica il prezzo del livello.
 

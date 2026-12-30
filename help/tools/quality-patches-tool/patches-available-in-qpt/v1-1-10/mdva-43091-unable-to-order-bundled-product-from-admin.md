@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '403'
 ht-degree: 0%
 ---
 # MDVA-43091: impossibile ordinare il prodotto in bundle dall&#39;amministratore
@@ -43,9 +44,7 @@ La patch MDVA-43091 risolve il problema che impediva agli utenti di ordinare il 
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.3 - 2.4.3-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -58,7 +57,7 @@ Quando si tenta di ordinare il prodotto in bundle dall&#39;amministratore, viene
 1. Crea un prodotto in bundle con due opzioni.
 1. Crea un account cliente sul front-end.
 1. Vai a **Amministratore** > **Vendite** > **Ordini** > **Crea nuovo ordine**.
-   * Seleziona l’account cliente appena creato.
+   * Select l’account cliente appena creato.
    * Prova ad aggiungere il prodotto nel carrello.
 
 <u>Risultati previsti</u>:

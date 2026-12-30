@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '431'
+source-wordcount: '372'
 ht-degree: 0%
 ---
 # ACSD-58735: la chiave API YouTube non configurata correttamente causa un errore durante l’aggiunta di video a livello di visualizzazione archivio
@@ -40,9 +41,7 @@ La patch ACSD-58735 risolve il problema se la configurazione errata della chiave
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.2 - 2.4.6-p7
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -54,7 +53,7 @@ Una configurazione errata della chiave API YouTube causa un errore durante l’a
 1. Cambia il livello *Ambito* in *[!UICONTROL Main Website]*.
 1. Aggiungi la chiave API di YouTube.
 1. Vai a **[!UICONTROL Catalog]** > **[!UICONTROL Products]**.
-1. Selezionare un prodotto e scorrere fino a *[!UICONTROL Images and Video]*. Fare clic su **[!UICONTROL Add Video]**.
+1. Select qualsiasi prodotto e scorri fino a *[!UICONTROL Images and Video]*. Fare clic su **[!UICONTROL Add Video]**.
 1. Copia un collegamento video YouTube e incollalo nel campo collegamento video. Esci dal campo.
 
 <u>Risultati previsti</u>:

@@ -26,9 +26,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '395'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-48813: la ricerca non mostra risultati rilevanti in base al peso degli attributi della ricerca
@@ -45,9 +46,7 @@ La patch ACSD-48813 risolve il problema per cui la ricerca non mostra risultati 
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.3 - 2.4.6
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -61,7 +60,7 @@ La ricerca non mostra risultati rilevanti in base al peso della ricerca degli at
 1. Vai a **[!UICONTROL Stores]** > **[!UICONTROL Attributes]** > **[!UICONTROL Products]**.
 1. Apri l&#39;attributo *name*.
 1. Apri la scheda *[!UICONTROL Properties]* della vetrina.
-1. Selezionare [!UICONTROL Search Weight] = *10* dal valore a discesa.
+1. Select [!UICONTROL Search Weight] = *10* dal valore a discesa.
 1. Fare clic su **[!UICONTROL Save Attribute]**.
 1. Aprire la vetrina e cercare la parola *Indietro*.
 

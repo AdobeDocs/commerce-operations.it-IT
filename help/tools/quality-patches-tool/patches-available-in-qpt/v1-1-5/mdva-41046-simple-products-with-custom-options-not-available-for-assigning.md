@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-41046: prodotti semplici con opzioni personalizzate non disponibili per l''assegnazione'
-description: La patch MDVA-41046 risolve il problema, in cui non sono disponibili prodotti semplici con opzioni personalizzate da assegnare a un prodotto configurabile o raggruppato. Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/it/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. L'ID della patch è MDVA-41046. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
+description: La patch MDVA-41046 risolve il problema, in cui non sono disponibili prodotti semplici con opzioni personalizzate da assegnare a un prodotto configurabile o raggruppato. Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. L'ID della patch è MDVA-41046. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
 feature: Products
 role: Developer
 exl-id: 7fd7a9db-f834-4aea-a9d7-6e9535c037c8
@@ -17,9 +17,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '508'
+source-wordcount: '453'
 ht-degree: 0%
 ---
 # MDVA-41046: prodotti semplici con opzioni personalizzate non disponibili per l&#39;assegnazione
@@ -36,9 +37,7 @@ La patch MDVA-41046 risolve il problema, in cui non sono disponibili prodotti se
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -51,7 +50,7 @@ Non sono disponibili prodotti semplici con opzioni personalizzate da assegnare a
 1. Salva il prodotto semplice.
 1. Ora vai alla pagina Crea prodotto configurabile.
 1. Segui la procedura guidata &quot;Crea configurazione&quot; e assicurati di selezionare *Giallo* come colore dell&#39;attributo.
-1. Senza salvare il prodotto configurabile, seleziona l’opzione &quot;Scegli un prodotto diverso&quot; dal menu a discesa Seleziona.
+1. Senza salvare il prodotto configurabile, seleziona l’opzione &quot;Scegli un prodotto diverso&quot; dal menu a discesa Select.
 1. Verrà aperta una griglia di prodotto filtrata in base all’attributo di colore giallo. Ora seleziona il prodotto semplice creato in precedenza con opzioni personalizzabili.
 1. Salva il prodotto configurabile.
 
@@ -68,7 +67,7 @@ La sezione Configurazione è vuota.
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 

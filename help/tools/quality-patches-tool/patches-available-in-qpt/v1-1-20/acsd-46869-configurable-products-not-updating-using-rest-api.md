@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '393'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-46869: i prodotti configurabili non vengono aggiornati utilizzando l’API REST al momento del pagamento
@@ -47,9 +48,7 @@ La patch ACSD-46869 risolve il problema che impedisce l’aggiornamento dei prod
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.4 - 2.4.5
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella [[!DNL QPT] pagina di destinazione](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -58,7 +57,7 @@ I prodotti configurabili non vengono aggiornati utilizzando l’API REST durante
 <u>Passaggi da riprodurre</u>:
 
 1. Crea un prodotto configurabile con attributi di colore e dimensioni.
-1. Selezionare **[!UICONTROL Options]** e aggiungere il prodotto al carrello.
+1. Select **[!UICONTROL Options]** e aggiungere il prodotto al carrello.
 1. Vai a **[!UICONTROL Checkout]**, aggiorna le dimensioni più volte tranne che per la quantità, quindi controlla la richiesta e la risposta.
 1. Quando si aggiornano le dimensioni, viene visualizzata la seguente risposta.
 

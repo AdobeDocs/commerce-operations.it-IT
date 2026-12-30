@@ -21,9 +21,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '520'
+source-wordcount: '465'
 ht-degree: 0%
 ---
 # MDVA-31763: le regole dei prezzi del catalogo vengono ripristinate fino alla reindicizzazione manuale
@@ -40,9 +41,7 @@ La patch di MDVA-31763 risolve il problema del ripristino delle regole dei prezz
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -54,7 +53,7 @@ Quando l&#39;indicizzatore parziale `catalogrule_product` viene eseguito su prod
 1. Vai a **Archivi** > **Attributi** > **Prodotto** e cerca l&#39;attributo &quot;produttore&quot;.
    * Aggiungi alcune opzioni e imposta &quot;Usa per le condizioni delle regole promozionali&quot; su *Sì*.
 1. Vai a **Archivi** > **Attributi** > **Set di attributi**.
-   * Selezionare il set di attributi predefinito e aggiungervi l&#39;attributo &quot;produttore&quot;.
+   * Select il set di attributi predefinito e aggiungervi l’attributo &quot;producer&quot;.
 1. Crea un prodotto configurabile con un paio di varianti.
 1. Imposta il valore dell’attributo &quot;produttore&quot; per il prodotto configurabile creato in precedenza.
 1. Creare regole di catalogo:

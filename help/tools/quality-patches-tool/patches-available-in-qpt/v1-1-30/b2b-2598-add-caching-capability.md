@@ -41,9 +41,10 @@ topic_v2:
 industry_v2:
   - id: aad1e361-483a-40cf-9a88-144325515074
     internal-label: Retail
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '422'
+source-wordcount: '363'
 ht-degree: 0%
 ---
 # B2B-2598: aggiunge funzionalità di caching alle query GraphQl `storeConfig`, `currency`, `country`, `countries` e `availableStores`
@@ -60,9 +61,7 @@ La patch B2B-2598 aggiunge la funzionalità di caching alle query GraphQl `store
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.4 - 2.4.6
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 

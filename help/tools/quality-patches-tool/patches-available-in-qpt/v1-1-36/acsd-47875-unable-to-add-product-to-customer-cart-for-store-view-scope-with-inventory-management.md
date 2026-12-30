@@ -23,9 +23,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '442'
 ht-degree: 0%
 ---
 # ACSD-47875: impossibile aggiungere il prodotto al carrello per l’ambito di visualizzazione del negozio con gestione dell’inventario
@@ -42,9 +43,7 @@ La patch ACSD-47875 risolve il problema che impediva l’aggiunta di un prodotto
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.7 - 2.4.6-p2
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni di [!DNL Quality Patches Tool]. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -67,7 +66,7 @@ Gli utenti amministratori non possono aggiungere un prodotto a un carrello clien
 1. Passare alla pagina **[!UICONTROL Customer Edit]** nell&#39;amministratore. Fare clic su **[!UICONTROL Manage Shopping Cart]**.
 1. Modificare l&#39;ambito della visualizzazione archivio nella nuova visualizzazione archivio.
 1. Andare alla sezione **[!UICONTROL Products]** e cercare il prodotto.
-1. Selezionare il prodotto e fare clic su **[!UICONTROL Add selections to my cart]**.
+1. Select il prodotto e fare clic su **[!UICONTROL Add selections to my cart]**.
 
 <u>Risultati previsti</u>:
 

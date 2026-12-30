@@ -28,9 +28,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '644'
+source-wordcount: '589'
 ht-degree: 0%
 ---
 # ACSD-43887: dettagli non corretti visualizzati nella pagina di pagamento per il pagamento dell&#39;assegno
@@ -47,9 +48,7 @@ La patch di ACSD-43887 risolve il problema della visualizzazione di dettagli non
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.4.2 - 2.4.4
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -77,7 +76,7 @@ I dettagli errati vengono visualizzati nella pagina Pagamento di pagamento di pa
 
 1. Esci e accedi con l&#39;account &quot;Utente predefinito&quot;.
 1. Aggiungi al carrello il prodotto virtuale creato al passaggio 1 e procedi al pagamento.
-1. Seleziona PayPal Express come metodo di pagamento e fai clic su **Inserisci ordine di acquisto**.
+1. Select PayPal Express come metodo di pagamento e fai clic su **Inserisci ordine di acquisto**.
 1. Esci e accedi con l&#39;account amministratore della società.
 1. Vai a **I miei ordini di acquisto** e da **Ordini di acquisto società**, fai clic su **Visualizza** per l&#39;ordine creato al passaggio nove.
 1. Approva l&#39;ordine fornitore. Lo stato dell&#39;ordine fornitore deve essere &quot;Approvato: Pagamento in sospeso&quot;.

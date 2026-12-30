@@ -22,9 +22,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '500'
+source-wordcount: '445'
 ht-degree: 0%
 ---
 # MDVA-41350: eccezione quando l&#39;amministratore aggiunge prodotti al di fuori del proprio accesso
@@ -41,9 +42,7 @@ La patch di MDVA-41350 risolve il problema che causa un errore di eccezione anzi
 
 * Adobe Commerce (tutti i metodi di implementazione) 2.3.0 - 2.4.3-p1
 
->[!NOTE]
->
->La patch potrebbe diventare applicabile ad altre versioni con le nuove versioni dello strumento Patch di qualità. Per verificare se la patch è compatibile con la versione di Adobe Commerce in uso, aggiornare il pacchetto `magento/quality-patches` alla versione più recente e verificare la compatibilità nella pagina [[!DNL Quality Patches Tool]: Cerca patch](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilizza l’ID patch come parola chiave di ricerca per individuare la patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problema
 
@@ -53,7 +52,7 @@ Quando un utente amministratore con accesso limitato aggiunge un prodotto tramit
 
 1. Accedi all’amministratore come utente con accesso solo a un sito web specifico.
 1. Vai a **Vendite** > **Ordini** e fai clic su **Crea nuovo ordine**.
-1. Seleziona un cliente e una vista Store.
+1. Select una vista cliente e un negozio.
 1. Fai clic su **Aggiungi prodotti per SKU**.
 1. Cerca uno SKU non assegnato ad alcun sito Web o non assegnato al sito Web a cui hai accesso.
 1. Fai clic su **Aggiungi all&#39;ordine**.
