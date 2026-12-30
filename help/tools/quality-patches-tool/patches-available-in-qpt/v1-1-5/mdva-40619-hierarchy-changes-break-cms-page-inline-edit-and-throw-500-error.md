@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-40619: le modifiche della gerarchia interrompono la modifica in linea della pagina CMS e generano l''errore 500'
-description: La patch MDVA-40619 risolve il problema relativo alle modifiche apportate alla gerarchia delle pagine di CMS che causano l'interruzione della modifica in linea della pagina di CMS e la generazione di "errore 500". Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. L'ID della patch è MDVA-40619. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
+description: La patch MDVA-40619 risolve il problema relativo alle modifiche apportate alla gerarchia delle pagine di CMS che causano l'interruzione della modifica in linea della pagina di CMS e la generazione di "errore 500". Questa patch è disponibile quando è installato [Quality Patches Tool (QPT)](https://experienceleague.adobe.com/it/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.5. L'ID della patch è MDVA-40619. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.4.
 feature: CMS
 role: Admin
 exl-id: 148cb0a5-5a6c-4cfa-bf95-4bafc57beec6
