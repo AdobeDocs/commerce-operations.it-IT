@@ -29,7 +29,7 @@ ht-degree: 0%
 ---
 # ACSD-61667: migliora le prestazioni di inventario per la creazione di spedizioni
 
-La patch ACSD-61667 risolve il problema che impedisce al commerciante di spedire l&#39;ordine quando l&#39;archivio di prelievo [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/introduction) (precedentemente MSI) è abilitato con più origini. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53. L’ID della patch è ACSD-61667. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
+La patch ACSD-61667 risolve il problema che impedisce al commerciante di spedire l&#39;ordine quando l&#39;archivio di prelievo [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/it/docs/commerce-admin/inventory/introduction) (precedentemente MSI) è abilitato con più origini. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53. L’ID della patch è ACSD-61667. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
 
 ## Prodotti e versioni interessati
 
@@ -73,7 +73,7 @@ Si riceve un errore *503 di timeout massimo di esecuzione*.
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 

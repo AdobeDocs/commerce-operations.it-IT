@@ -34,7 +34,7 @@ ht-degree: 0%
 ---
 # ACSD-62670: errore durante l&#39;esportazione di *[!UICONTROL Ordered Products Report]* in CSV e XML
 
-La patch ACSD-62670 risolve il problema che causava la generazione di un errore durante l&#39;esportazione di *[!UICONTROL Ordered Products Report]* in CSV e XML. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.56. L’ID della patch è ACSD-62670. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
+La patch ACSD-62670 risolve il problema che causava la generazione di un errore durante l&#39;esportazione di *[!UICONTROL Ordered Products Report]* in CSV e XML. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=it) 1.1.56. L’ID della patch è ACSD-62670. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
 
 ## Prodotti e versioni interessati
 
@@ -70,7 +70,7 @@ L&#39;esportazione di *[!UICONTROL Ordered Products Report]* genera l&#39;errore
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 
