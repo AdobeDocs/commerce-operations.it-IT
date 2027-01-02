@@ -32,7 +32,7 @@ ht-degree: 0%
 ---
 # ACSD-60584: il token di accesso creato per un sito Web può accedere alle informazioni su altri siti Web
 
-La patch ACSD-60584 risolve il problema per cui il token di accesso creato per l’utente su un sito web può accedere o modificare le informazioni del cliente su altri siti web. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.53. L’ID della patch è ACSD-60584. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
+La patch ACSD-60584 risolve il problema per cui il token di accesso creato per l’utente su un sito web può accedere o modificare le informazioni del cliente su altri siti web. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=it) 1.1.53. L’ID della patch è ACSD-60584. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
 
 ## Prodotti e versioni interessati
 
@@ -82,4 +82,4 @@ Per ulteriori informazioni su [!DNL Quality Patches Tool], vedere:
 * [Verifica se la patch è disponibile per il problema di Adobe Commerce utilizzando  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) nella guida di [!UICONTROL Quality Patches Tool].
 
 
-Per informazioni sulle altre patch disponibili in QPT, fare riferimento a [[!DNL Quality Patches Tool]: Cercare le patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) nella guida di [!DNL Quality Patches Tool].
+Per informazioni sulle altre patch disponibili in QPT, fare riferimento a [[!DNL Quality Patches Tool]: Cercare le patch](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=it) nella guida di [!DNL Quality Patches Tool].

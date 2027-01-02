@@ -27,7 +27,7 @@ ht-degree: 0%
 ---
 # ACSD-60267: l’FPT non si applica correttamente quando i prodotti vengono aggiunti tramite opzioni di prodotto configurabili
 
-La patch ACSD-60267 risolve il problema relativo alla corretta applicazione dell&#39;imposta sul prodotto (FPT, Fixed Product Tax) quando si aggiungono prodotti semplici direttamente al carrello, ma non riesce quando si selezionano gli stessi prodotti tramite opzioni di prodotto configurabili. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.54. L’ID della patch è ACSD-60267. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
+La patch ACSD-60267 risolve il problema relativo alla corretta applicazione dell&#39;imposta sul prodotto (FPT, Fixed Product Tax) quando si aggiungono prodotti semplici direttamente al carrello, ma non riesce quando si selezionano gli stessi prodotti tramite opzioni di prodotto configurabili. Questa patch è disponibile quando è installato [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=it) 1.1.54. L’ID della patch è ACSD-60267. Il problema è pianificato per essere risolto in Adobe Commerce 2.4.8.
 
 ## Prodotti e versioni interessati
 
@@ -73,7 +73,7 @@ La FPT (Fixed Product Tax, imposta fissa sui prodotti) funziona correttamente qu
 Per applicare singole patch, utilizzare i collegamenti seguenti, a seconda del metodo di distribuzione utilizzato:
 
 * Adobe Commerce o Magento Open Source on-premise: [[!DNL Quality Patches Tool] > Utilizzo](/help/tools/quality-patches-tool/usage.md) nella guida di [!DNL Quality Patches Tool].
-* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
+* Adobe Commerce su infrastruttura cloud: [Aggiornamenti e patch > Applica patch](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) nella guida Commerce su infrastruttura cloud.
 
 ## Lettura correlata
 
